@@ -8,7 +8,7 @@ import os
 OUT = os.path.join(os.path.dirname(__file__), '..', 'public', 'images', 'anim')
 os.makedirs(OUT, exist_ok=True)
 
-GREEN9, GREEN7, COURT, KITCHEN, BALL = '#053d2c', '#0b6e4f', '#1f8a63', '#3aa57c', '#d7f171'
+GREEN9, GREEN7, COURT, KITCHEN, BALL = '#112a46', '#1d4a78', '#2a6096', '#4a86c0', '#d7f171'
 RED, ORANGE = '#e5484d', '#f08a24'
 FONT = "font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif"
 
@@ -35,7 +35,7 @@ def svg(w, h, title, desc, style, body):
 
 def court_top(w=640, h=330):
     """Top view court: x 40..600 (44 ft), y 40..290 (20 ft). Net x=320, kitchen lines 231/409."""
-    return (f'<rect width="{w}" height="{h}" rx="16" fill="#effaf4"/>'
+    return (f'<rect width="{w}" height="{h}" rx="16" fill="#eef6fd"/>'
             f'<rect x="40" y="40" width="560" height="250" fill="{COURT}"/>'
             f'<rect x="231" y="40" width="178" height="250" fill="{KITCHEN}"/>'
             '<g stroke="#fff" stroke-width="3" fill="none"><rect x="40" y="40" width="560" height="250"/>'
@@ -94,7 +94,7 @@ def two_bounce():
             + ring(505, 100, 'r1') + ring(150, 218, 'r2') + ring(418, 226, 'r3', BALL)
             + pill(480, 142, '1  Serve must bounce', BALL, 'l1')
             + pill(160, 262, '2  Return must bounce', BALL, 'l2')
-            + pill(500, 276, '3  Now anyone may volley', '#0e7c5a', 'l3')
+            + pill(500, 276, '3  Now anyone may volley', '#1d4a78', 'l3')
             + f'<g class="ball"><circle r="8" fill="{BALL}" stroke="{GREEN9}" stroke-width="1.5"/></g>'
             + f'<text x="320" y="320" text-anchor="middle" font-size="13" font-weight="700" fill="{GREEN9}">The two-bounce rule: bounce, bounce, then play</text>')
     return svg(640, 330, 'Animation: the two-bounce rule',
@@ -164,7 +164,7 @@ def kitchen():
         + keyframes('mv', move) + keyframes('bl', ball) + keyframes('lg', legal) + keyframes('ft', fault) + keyframes('fo', foot)
         + '@media (prefers-reduced-motion:reduce){.legal{opacity:0!important}.foot{opacity:.9!important}}'
     )
-    body = (f'<rect width="640" height="300" rx="16" fill="#effaf4"/>'
+    body = (f'<rect width="640" height="300" rx="16" fill="#eef6fd"/>'
             f'<rect x="0" y="{G}" width="640" height="50" fill="{COURT}"/>'
             f'<rect x="310" y="{G}" width="90" height="50" fill="{KITCHEN}"/>'
             f'<rect x="306" y="{G}" width="8" height="50" fill="#fff"/>'
@@ -175,7 +175,7 @@ def kitchen():
             f'<text x="402" y="{G - 80}" text-anchor="middle" font-size="12" font-weight="800" fill="{GREEN9}">NET</text>'
             f'<g class="who">{figure()}</g>'
             f'<g class="ball"><circle r="8" fill="{BALL}" stroke="{GREEN9}" stroke-width="1.5"/></g>'
-            + pill(160, 60, 'LEGAL: both feet behind the line', '#0e7c5a', 'legal', wpx=250)
+            + pill(160, 60, 'LEGAL: both feet behind the line', '#1d4a78', 'legal', wpx=250)
             + pill(160, 60, 'FAULT: foot on the kitchen line', RED, 'fault', wpx=250)
             + f'<text x="320" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="{GREEN9}">The kitchen rule: no volleys while touching the kitchen or its line</text>')
     return svg(640, 300, 'Animation: the kitchen (non-volley zone) rule',
