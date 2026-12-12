@@ -14,10 +14,9 @@ This policy explains what information Pickleball Rules Coach ("we", "us") collec
 
 ## Information we collect
 
-- **Information you send us.** If you email us, we receive your email address and whatever you include in your message.
 - **Technical information.** Like most websites, our hosting provider automatically records basic technical data such as your IP address, browser type, pages visited and the time of your visit. This is used to keep the site secure and running well.
 
-We do not ask you to create an account, and we do not sell your personal information.
+This is an information-only website. There are no forms, accounts, comments or newsletters, so we do not ask you for any personal information, and we do not sell personal information.
 
 ## Cookies and analytics
 
@@ -33,7 +32,7 @@ We share information only with service providers that help us run the site (such
 
 ## Your choices and rights
 
-You can ask us to access, correct or delete the personal information you've sent us. Depending on where you live, including in states such as California, you may have additional privacy rights. To make a request, [contact us](/contact/).
+Because we do not collect personal information through forms or accounts, there is no personal profile about you to access or delete. You can limit the technical data your browser shares by using its privacy settings. Depending on where you live, including in states such as California, you may have additional privacy rights under local law.
 
 ## Children's privacy
 

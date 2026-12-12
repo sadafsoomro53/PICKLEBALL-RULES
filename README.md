@@ -6,7 +6,7 @@ A fast, SEO-focused static site about pickleball rules for a US audience. It's b
 
 Open `site.config.mjs` and change `SITE_URL` (no trailing slash). Alternatively, set a `SITE_URL` environment variable in Netlify or Vercel, which overrides the file. Canonical tags, Open Graph URLs, JSON-LD, `sitemap.xml`, `robots.txt` and `llms.txt` all read from it.
 
-`SITE_NAME` and `CONTACT_EMAIL` (currently a placeholder) live in the same file.
+`SITE_NAME` lives in the same file. The site is information-only: there is no contact page or email address on purpose.
 
 ## Commands
 
@@ -28,7 +28,7 @@ Open `site.config.mjs` and change `SITE_URL` (no trailing slash). Alternatively,
 - **Author box:** fill in `AUTHOR` in `site.config.mjs` with a real coach to show the byline and Person schema. It stays hidden while empty.
 - **Animations:** `python scripts/make-animations.py` regenerates the animated SVG diagrams in `public/images/anim/`.
 - `original-article/`: the article exactly as delivered (reference only; the site does not read it).
-- `src/content/info/`: About, Contact, Privacy Policy, Terms.
+- `src/content/info/`: About, Privacy Policy, Terms.
 - Front matter: `title` (H1), `metaTitle`, `metaDescription`, `crumb` (nav and breadcrumb label), `level`, `parent`, `draft`, keywords and dates.
 - Custom heading anchors: `## Heading {#my-anchor}`.
 

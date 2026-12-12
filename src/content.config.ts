@@ -30,7 +30,7 @@ const rules = defineCollection({
   }),
 });
 
-// About, Contact, Privacy Policy, Terms.
+// About, Privacy Policy, Terms.
 const info = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/info' }),
   schema: pageSchema,

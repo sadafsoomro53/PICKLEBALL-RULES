@@ -36,6 +36,3 @@ The site is provided "as is," without warranties of any kind. To the fullest ext
 
 We may update these terms from time to time. The date above shows when they last changed. Continued use of the site means you accept the updated terms.
 
-## Contact
-
-Questions about these terms? [Contact us](/contact/).

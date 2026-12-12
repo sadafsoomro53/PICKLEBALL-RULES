@@ -8,7 +8,7 @@ import BounceBall from '../components/BounceBall.astro';
 import { getRulePages, getInfoPages, childrenOf, byUrl, trail, resources, PILLAR_URL, type RulePage, type InfoPage } from '../lib/pages';
 import { extractFaqs } from '../lib/faq';
 import { article, breadcrumbList, faqPage, graph, organization, website, webPage } from '../lib/schema';
-import { CONTACT_EMAIL, AUTHOR } from '../../site.config.mjs';
+import { AUTHOR } from '../../site.config.mjs';
 
 export async function getStaticPaths() {
   const rules = await getRulePages();
@@ -76,9 +76,9 @@ if (kind === 'rule') {
   }
 } else {
   crumbs = [{ name: 'Home', url: '/' }, { name: d.crumb, url: d.url }];
-  const type = d.url === '/about/' ? 'AboutPage' : d.url === '/contact/' ? 'ContactPage' : 'WebPage';
+  const type = d.url === '/about/' ? 'AboutPage' : 'WebPage';
   jsonLd = graph(webPage({ url: d.url, name: d.title, description: d.metaDescription, type }), breadcrumbList(crumbs), organization(), website());
-  infoHtml = (entry.rendered?.html || '').replaceAll('{{CONTACT_EMAIL}}', `<a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>`);
+  infoHtml = (entry.rendered?.html || '');
 }
 const toc = headings.filter((h) => h.depth === 2);
 const isRule = kind === 'rule';
@@ -145,7 +145,7 @@ const levelLabel = isRule ? (entry.data.level === 1 ? 'Complete guide' : entry.d
           <aside class="sources" aria-labelledby="sources-heading">
             <h2 id="sources-heading">Sources</h2>
             <ul>{entry.data.sources.map((x) => <li><a href={x.url} rel="noopener" target="_blank">{x.name}</a></li>)}</ul>
-            <p>Rules are checked against the current USA Pickleball rulebook. Spotted something out of date? <a href="/contact/">Tell me</a>.</p>
+            <p>Rules are checked against the current USA Pickleball rulebook. We update these pages whenever the rulebook changes.</p>
           </aside>
         )}
       </article>

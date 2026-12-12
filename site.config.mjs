@@ -7,8 +7,6 @@ export const SITE_URL = (process.env.SITE_URL || 'https://www.example.com').repl
 
 export const SITE_NAME = 'Pickleball Rules Coach';
 export const SITE_TAGLINE = 'Every pickleball rule, taught the way a coach explains it on court.';
-// Placeholder contact address: replace before launch.
-export const CONTACT_EMAIL = 'hello@example.com';
 export const DEFAULT_OG_IMAGE = '/og/default.png';
 
 // AUTHOR BOX: fill in a REAL coach to show the author box and Person schema

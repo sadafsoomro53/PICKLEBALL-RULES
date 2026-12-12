@@ -24,8 +24,8 @@ Every lesson is checked against the current **USA Pickleball Official Rulebook**
 - **Club and rec players** who want to settle questions at open play
 - **Coaches and instructors** looking for clear explanations to share with students
 
-## Spotted an error?
+## How we keep it accurate
 
-Rules are our whole job, so we take accuracy seriously. If you think something is wrong or out of date, please [contact us](/contact/) and we will review it quickly.
+Rules are our whole job, so we take accuracy seriously. Every page is checked against the current USA Pickleball rulebook and updated when the rules change, and each page shows the date it was last updated.
 
 Start learning with our [complete guide to pickleball rules](/pickleball-rules/).
