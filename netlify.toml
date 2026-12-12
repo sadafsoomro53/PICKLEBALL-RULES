@@ -1,0 +1,24 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+  # SITE_URL = "https://www.your-domain.com"   # optional: overrides site.config.mjs
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Send the bare root of the pillar's old-style variants to the canonical URL.
+[[redirects]]
+  from = "/pickleball-rules"
+  to = "/pickleball-rules/"
+  status = 301

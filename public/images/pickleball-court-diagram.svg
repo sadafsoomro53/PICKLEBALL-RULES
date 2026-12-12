@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" role="img" aria-labelledby="t d">
+<title id="t">Pickleball court diagram</title>
+<desc id="d">A 20 by 44 foot pickleball court seen from above, with the net in the middle, a 7-foot non-volley zone (kitchen) on each side of the net, and left and right service courts 10 by 15 feet behind each kitchen.</desc>
+<rect width="880" height="440" fill="#effaf4"/>
+<rect x="44" y="40" width="792" height="360" fill="#1f8a63"/>
+<rect x="314" y="40" width="252" height="360" fill="#3aa57c"/>
+<g stroke="#fff" stroke-width="4" fill="none">
+<rect x="44" y="40" width="792" height="360"/>
+<line x1="314" y1="40" x2="314" y2="400"/><line x1="566" y1="40" x2="566" y2="400"/>
+<line x1="44" y1="220" x2="314" y2="220"/><line x1="566" y1="220" x2="836" y2="220"/>
+</g>
+<line x1="440" y1="34" x2="440" y2="406" stroke="#053d2c" stroke-width="6"/>
+<circle cx="440" cy="34" r="6" fill="#053d2c"/><circle cx="440" cy="406" r="6" fill="#053d2c"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#fff" text-anchor="middle" font-weight="700">
+<text x="377" y="204" font-size="19">KITCHEN</text><text x="377" y="228" font-size="14" font-weight="500">non-volley</text><text x="377" y="246" font-size="14" font-weight="500">zone, 7 ft</text>
+<text x="503" y="204" font-size="19">KITCHEN</text><text x="503" y="228" font-size="14" font-weight="500">non-volley</text><text x="503" y="246" font-size="14" font-weight="500">zone, 7 ft</text>
+<text x="179" y="126" font-size="17">Left service court</text><text x="179" y="148" font-size="14" font-weight="500">10 ft × 15 ft</text>
+<text x="179" y="306" font-size="17">Right service court</text><text x="179" y="328" font-size="14" font-weight="500">10 ft × 15 ft</text>
+<text x="701" y="126" font-size="17">Right service court</text><text x="701" y="148" font-size="14" font-weight="500">10 ft × 15 ft</text>
+<text x="701" y="306" font-size="17">Left service court</text><text x="701" y="328" font-size="14" font-weight="500">10 ft × 15 ft</text>
+</g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#053d2c" text-anchor="middle" font-size="15" font-weight="600">
+<text x="440" y="21">NET: 36 in at posts, 34 in at center</text>
+<text x="440" y="430">Court: 20 ft wide × 44 ft long (baseline 22 ft from the net)</text>
+<text x="22" y="224" transform="rotate(-90 22 224)">Baseline</text>
+<text x="858" y="224" transform="rotate(90 858 224)">Baseline</text>
+</g>
+</svg>

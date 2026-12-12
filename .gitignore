@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+.netlify/
+.vercel/
+# Private keyword research: not for a public repo
+inputs/
+# Raw Lighthouse output (large); summary lives in the README/report
+reports/lighthouse/

@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { categories, PILLAR_URL } from '../lib/pages';
+import { graph, organization, website, webPage } from '../lib/schema';
+import { SITE_NAME } from '../../site.config.mjs';
+const cats = await categories();
+const title = 'Pickleball Rules Explained by a Coach | Pickleball Rules Coach';
+const description = 'Learn every pickleball rule in plain English: serving, the two-bounce rule, the kitchen, scoring, singles, doubles and line calls, updated for 2026.';
+const jsonLd = graph(webPage({ url: '/', name: title, description }), organization(), website());
+---
+<Base title={title} description={description} url="/" jsonLd={jsonLd}>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Learn pickleball rules the way a coach teaches them</h1>
+      <p>Welcome to {SITE_NAME}! Whether you are stepping on court for the first time or settling a debate at open play, every rule here is explained in plain English and checked against the 2026 USA Pickleball rulebook.</p>
+      <p><a class="btn" href={PILLAR_URL}>Start with the complete rules guide</a></p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2 style="margin-top:0">Pick your lesson</h2>
+      <p>Work through the topics in order, or jump straight to the rule that's puzzling you.</p>
+      <ul class="cards">
+        {cats.map((c) => (
+          <li><a class="card" href={c.data.url}><strong>{c.data.crumb}</strong><span>{c.data.metaDescription}</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

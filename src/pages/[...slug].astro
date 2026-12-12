@@ -1,0 +1,125 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { getRulePages, getInfoPages, childrenOf, byUrl, trail, PILLAR_URL, type RulePage, type InfoPage } from '../lib/pages';
+import { extractFaqs } from '../lib/faq';
+import { article, breadcrumbList, faqPage, graph, organization, website, webPage } from '../lib/schema';
+import { CONTACT_EMAIL } from '../../site.config.mjs';
+
+export async function getStaticPaths() {
+  const rules = await getRulePages();
+  const info = await getInfoPages();
+  return [
+    ...rules.map((entry) => ({ params: { slug: entry.data.url.replace(/^\/|\/$/g, '') }, props: { kind: 'rule', entry } })),
+    ...info.map((entry) => ({ params: { slug: entry.data.url.replace(/^\/|\/$/g, '') }, props: { kind: 'info', entry } })),
+  ];
+}
+
+type Props = { kind: 'rule'; entry: RulePage } | { kind: 'info'; entry: InfoPage };
+const { kind, entry } = Astro.props as Props;
+const d = entry.data;
+const fmtDate = (dt?: Date) => dt?.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+let crumbs: { name: string; url: string }[];
+let jsonLd: object;
+let Content: any = null;
+let headings: { depth: number; slug: string; text: string }[] = [];
+let related: { heading: string; items: { url: string; name: string; desc: string }[]; back?: { url: string; name: string }[] } | null = null;
+let minutes = 0;
+let infoHtml = '';
+
+if (kind === 'rule') {
+  const r = await render(entry);
+  Content = r.Content;
+  headings = r.headings;
+  crumbs = await trail(entry);
+  const faqs = extractFaqs(entry.body);
+  minutes = Math.max(1, Math.round((entry.body || '').replace(/<!--[\s\S]*?-->/g, '').split(/\s+/).length / 230));
+  const nodes: object[] = [
+    article({ url: d.url, headline: d.title, description: d.metaDescription, datePublished: d.datePublished,
+      dateModified: d.dateModified, keywords: [entry.data.mainKeyword, ...entry.data.supportingKeywords.slice(0, 5)], about: 'Pickleball' }),
+    breadcrumbList(crumbs),
+  ];
+  if (faqs.length) nodes.push(faqPage(d.url, faqs));
+  jsonLd = graph(...nodes, organization(), website());
+
+  // Hub-and-spoke navigation block under every lesson.
+  const card = (p: RulePage) => ({ url: p.data.url, name: p.data.crumb, desc: p.data.metaDescription });
+  if (entry.data.level === 1) {
+    related = { heading: 'Every rule topic, one lesson at a time', items: (await childrenOf(d.url)).map(card) };
+  } else if (entry.data.level === 2) {
+    const kids = await childrenOf(d.url);
+    related = {
+      heading: kids.length ? `Lessons in ${d.crumb.toLowerCase()}` : 'Keep learning',
+      items: kids.map(card),
+      back: [{ url: PILLAR_URL, name: 'Back to the complete pickleball rules guide' }],
+    };
+  } else {
+    const parent = await byUrl(entry.data.parent!);
+    const siblings = (await childrenOf(entry.data.parent!)).filter((p) => p.id !== entry.id);
+    related = {
+      heading: 'Keep learning',
+      items: [parent!, ...siblings].map(card),
+      back: [{ url: PILLAR_URL, name: 'Back to the complete pickleball rules guide' }],
+    };
+  }
+} else {
+  crumbs = [{ name: 'Home', url: '/' }, { name: d.crumb, url: d.url }];
+  const type = d.url === '/about/' ? 'AboutPage' : d.url === '/contact/' ? 'ContactPage' : 'WebPage';
+  jsonLd = graph(webPage({ url: d.url, name: d.title, description: d.metaDescription, type }), breadcrumbList(crumbs), organization(), website());
+  infoHtml = (entry.rendered?.html || '').replaceAll('{{CONTACT_EMAIL}}', `<a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>`);
+}
+const toc = headings.filter((h) => h.depth === 2);
+const isRule = kind === 'rule';
+---
+<Base
+  title={d.metaTitle}
+  description={d.metaDescription}
+  url={d.url}
+  noindex={d.draft}
+  ogType={isRule ? 'article' : 'website'}
+  jsonLd={jsonLd}
+  published={d.datePublished}
+  modified={d.dateModified}
+>
+  <div class="wrap">
+    <article class="article">
+      <Breadcrumbs items={crumbs} />
+      <header class="article-header">
+        <h1>{d.title}</h1>
+        {isRule && (
+          <p class="meta">
+            <span>Updated <time datetime={(d.dateModified || d.datePublished)?.toISOString().slice(0, 10)}>{fmtDate(d.dateModified || d.datePublished)}</time></span>
+            {!d.draft && <span>{minutes} min read</span>}
+            <span>Checked against the 2026 USA Pickleball rulebook</span>
+          </p>
+        )}
+      </header>
+      {d.draft && (
+        <p class="draft-note"><strong>Lesson in progress.</strong> The outline is set and the full lesson is on its way. Meanwhile, the <a href={PILLAR_URL}>complete pickleball rules guide</a> covers the essentials.</p>
+      )}
+      {isRule && toc.length >= 5 && (
+        <details class="toc">
+          <summary>In this lesson ({toc.length} sections)</summary>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </details>
+      )}
+      {isRule ? <Content /> : <Fragment set:html={infoHtml} />}
+    </article>
+
+    {related && (
+      <nav class="related" aria-labelledby="related-heading">
+        <h2 id="related-heading">{related.heading}</h2>
+        {related.items.length > 0 && (
+          <ul class="cards">
+            {related.items.map((it) => (
+              <li><a class="card" href={it.url}><strong>{it.name}</strong><span>{it.desc}</span></a></li>
+            ))}
+          </ul>
+        )}
+        {related.back?.map((b) => <p style="margin-top:1rem"><a class="back-link" href={b.url}>← {b.name}</a></p>)}
+      </nav>
+    )}
+  </div>
+</Base>

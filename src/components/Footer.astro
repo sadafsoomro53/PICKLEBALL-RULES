@@ -1,0 +1,29 @@
+---
+import { categories } from '../lib/pages';
+import { SITE_NAME, SITE_TAGLINE } from '../../site.config.mjs';
+const cats = await categories();
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <nav aria-label="Rules topics (footer)">
+        <h2>Pickleball rules</h2>
+        <ul>
+          <li><a href="/pickleball-rules/">Complete rules guide</a></li>
+          {cats.map((c) => <li><a href={c.data.url}>{c.data.crumb}</a></li>)}
+        </ul>
+      </nav>
+      <nav aria-label="Site">
+        <h2>{SITE_NAME}</h2>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="legal">© {year} {SITE_NAME}. {SITE_TAGLINE} Not affiliated with USA Pickleball. Always check the current official rulebook for sanctioned play.</p>
+  </div>
+</footer>

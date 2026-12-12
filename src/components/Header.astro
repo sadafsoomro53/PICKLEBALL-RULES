@@ -1,0 +1,26 @@
+---
+import Logo from './Logo.astro';
+import { categories } from '../lib/pages';
+import { SITE_NAME } from '../../site.config.mjs';
+const current = Astro.url.pathname;
+const cats = await categories();
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/"><Logo />{SITE_NAME}</a>
+    <a class="all-rules" href="/pickleball-rules/">All rules</a>
+  </div>
+  <nav class="topic-nav wrap" aria-label="Rules topics">
+    <ul>
+      {cats.map((c) => (
+        <li>
+          <a
+            href={c.data.url}
+            aria-current={current === c.data.url ? 'page' : undefined}
+            class={current !== c.data.url && current.startsWith(c.data.url) ? 'in-section' : undefined}
+          >{c.data.crumb}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</header>

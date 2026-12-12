@@ -1,0 +1,386 @@
+[
+ {
+  "to": "/pickleball-rules/how-to-play-pickleball/",
+  "anchor": "how to play pickleball",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/",
+  "anchor": "pickleball serving rules",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/singles-rules/",
+  "anchor": "pickleball singles rules",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/scoring-rules/",
+  "anchor": "pickleball scoring rules",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/doubles-rules/",
+  "anchor": "pickleball doubles rules",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/kitchen-rules/",
+  "anchor": "pickleball kitchen rules",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/line-rules/",
+  "anchor": "pickleball line rules",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/",
+  "anchor": "official pickleball rules",
+  "type": "Pillar \u2192 category (required)",
+  "from": "/pickleball-rules/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/how-to-play-pickleball/"
+ },
+ {
+  "to": "/pickleball-rules/how-to-play-pickleball/pickleball-vs-tennis-rules/",
+  "anchor": "pickleball vs tennis rules",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/how-to-play-pickleball/"
+ },
+ {
+  "to": "/pickleball-rules/how-to-play-pickleball/",
+  "anchor": "how to play pickleball",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/how-to-play-pickleball/pickleball-vs-tennis-rules/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/how-to-play-pickleball/pickleball-vs-tennis-rules/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/serving-rules/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/how-to-serve/",
+  "anchor": "how to serve in pickleball",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/serving-rules/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/drop-serve/",
+  "anchor": "drop serve rules",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/serving-rules/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/lets-and-faults/",
+  "anchor": "is there a let in pickleball",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/serving-rules/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/",
+  "anchor": "pickleball serving rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/serving-rules/how-to-serve/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/serving-rules/how-to-serve/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/",
+  "anchor": "pickleball serving rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/serving-rules/drop-serve/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/serving-rules/drop-serve/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/",
+  "anchor": "pickleball serving rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/serving-rules/lets-and-faults/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/serving-rules/lets-and-faults/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/singles-rules/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/scoring-rules/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/doubles-rules/"
+ },
+ {
+  "to": "/pickleball-rules/doubles-rules/stacking-switching-sides/",
+  "anchor": "stacking in pickleball",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/doubles-rules/"
+ },
+ {
+  "to": "/pickleball-rules/doubles-rules/game-formats/",
+  "anchor": "cutthroat and other pickleball formats",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/doubles-rules/"
+ },
+ {
+  "to": "/pickleball-rules/doubles-rules/",
+  "anchor": "pickleball doubles rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/doubles-rules/stacking-switching-sides/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/doubles-rules/stacking-switching-sides/"
+ },
+ {
+  "to": "/pickleball-rules/doubles-rules/",
+  "anchor": "pickleball doubles rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/doubles-rules/game-formats/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/doubles-rules/game-formats/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/kitchen-rules/"
+ },
+ {
+  "to": "/pickleball-rules/kitchen-rules/two-bounce-rule/",
+  "anchor": "two-bounce rule",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/kitchen-rules/"
+ },
+ {
+  "to": "/pickleball-rules/kitchen-rules/",
+  "anchor": "pickleball kitchen rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/kitchen-rules/two-bounce-rule/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/kitchen-rules/two-bounce-rule/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/line-rules/"
+ },
+ {
+  "to": "/pickleball-rules/line-rules/court-net-equipment/",
+  "anchor": "pickleball court and equipment rules",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/line-rules/"
+ },
+ {
+  "to": "/pickleball-rules/line-rules/",
+  "anchor": "pickleball line rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/line-rules/court-net-equipment/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/line-rules/court-net-equipment/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/official-rules/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/2026-rule-changes/",
+  "anchor": "new pickleball rules for 2026",
+  "type": "Category \u2192 its post",
+  "from": "/pickleball-rules/official-rules/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/",
+  "anchor": "official pickleball rules",
+  "type": "Up to parent (required)",
+  "from": "/pickleball-rules/official-rules/2026-rule-changes/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "complete pickleball rules guide",
+  "type": "Up to pillar (required)",
+  "from": "/pickleball-rules/official-rules/2026-rule-changes/"
+ },
+ {
+  "to": "/pickleball-rules/kitchen-rules/",
+  "anchor": "serve can't land in the kitchen",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/serving-rules/"
+ },
+ {
+  "to": "/pickleball-rules/line-rules/",
+  "anchor": "serve on the line",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/serving-rules/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/2026-rule-changes/",
+  "anchor": "2026 serve changes",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/serving-rules/"
+ },
+ {
+  "to": "/pickleball-rules/doubles-rules/",
+  "anchor": "doubles scoring",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/scoring-rules/"
+ },
+ {
+  "to": "/pickleball-rules/singles-rules/",
+  "anchor": "how to score singles",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/scoring-rules/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/2026-rule-changes/",
+  "anchor": "rally scoring change",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/scoring-rules/"
+ },
+ {
+  "to": "/pickleball-rules/scoring-rules/",
+  "anchor": "three-number score",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/doubles-rules/"
+ },
+ {
+  "to": "/pickleball-rules/doubles-rules/",
+  "anchor": "singles vs doubles",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/singles-rules/"
+ },
+ {
+  "to": "/pickleball-rules/kitchen-rules/two-bounce-rule/",
+  "anchor": "two-bounce rule",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/kitchen-rules/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/",
+  "anchor": "the serve",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/kitchen-rules/two-bounce-rule/"
+ },
+ {
+  "to": "/pickleball-rules/line-rules/",
+  "anchor": "line call rules",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/serving-rules/lets-and-faults/"
+ },
+ {
+  "to": "/pickleball-rules/",
+  "anchor": "full rules list",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/how-to-play-pickleball/"
+ },
+ {
+  "to": "/pickleball-rules/scoring-rules/",
+  "anchor": "how scoring works",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/how-to-play-pickleball/"
+ },
+ {
+  "to": "/pickleball-rules/kitchen-rules/",
+  "anchor": "what the kitchen is",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/how-to-play-pickleball/"
+ },
+ {
+  "to": "/pickleball-rules/serving-rules/",
+  "anchor": "legal serve rules",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/serving-rules/how-to-serve/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/2026-rule-changes/",
+  "anchor": "drop serve rule updates",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/serving-rules/drop-serve/"
+ },
+ {
+  "to": "/pickleball-rules/line-rules/court-net-equipment/",
+  "anchor": "court dimensions",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/line-rules/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/2026-rule-changes/",
+  "anchor": "2026 rule changes",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/official-rules/"
+ },
+ {
+  "to": "/pickleball-rules/official-rules/",
+  "anchor": "full official rulebook",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/official-rules/2026-rule-changes/"
+ },
+ {
+  "to": "/pickleball-rules/singles-rules/",
+  "anchor": "singles rules",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/doubles-rules/game-formats/"
+ },
+ {
+  "to": "/pickleball-rules/line-rules/court-net-equipment/",
+  "anchor": "court size and net height",
+  "type": "Sideways (contextual)",
+  "from": "/pickleball-rules/how-to-play-pickleball/pickleball-vs-tennis-rules/"
+ }
+]
