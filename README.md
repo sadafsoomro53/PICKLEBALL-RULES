@@ -27,6 +27,7 @@ Open `site.config.mjs` and change `SITE_URL` (no trailing slash). Alternatively,
 - Optional front matter: `quickAnswer` (answer-first box), `sources` (cited links plus Article `citation`), `printable` (Print / Save as PDF button).
 - **Author box:** fill in `AUTHOR` in `site.config.mjs` with a real coach to show the byline and Person schema. It stays hidden while empty.
 - **Animations:** `python scripts/make-animations.py` regenerates the animated SVG diagrams in `public/images/anim/`.
+- **Image formats:** photos go in as WebP (`npm run check:seo` fails on PNG/JPG/GIF in an `<img>`). Diagrams and animations stay SVG (sharp at any size and smaller). Only the social share image (`og/default.png`), `apple-touch-icon.png`, `favicon-32.png` and `favicon.ico` stay PNG/ICO, because WhatsApp, LinkedIn, iPhones and older browsers need those formats.
 - `original-article/`: the article exactly as delivered (reference only; the site does not read it).
 - `src/content/info/`: About, Privacy Policy, Terms.
 - Front matter: `title` (H1), `metaTitle`, `metaDescription`, `crumb` (nav and breadcrumb label), `level`, `parent`, `draft`, keywords and dates.

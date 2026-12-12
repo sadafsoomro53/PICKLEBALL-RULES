@@ -10,7 +10,7 @@ export const organization = () => ({
   '@id': ORG_ID,
   name: SITE_NAME,
   url: abs('/'),
-  logo: { '@type': 'ImageObject', url: abs('/icon-512.png'), width: 512, height: 512 },
+  logo: { '@type': 'ImageObject', url: abs('/icon-512.webp'), width: 512, height: 512 },
 });
 
 export const website = () => ({

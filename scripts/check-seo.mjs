@@ -69,6 +69,9 @@ for (const f of files) {
   for (const m of html.matchAll(/<img\b[^>]*>/g)) {
     if (!/\balt="/.test(m[0])) p("img without alt attribute");
     if (!/width="\d+"/.test(m[0]) || !/height="\d+"/.test(m[0])) p('img without width/height');
+    // Photos must be WebP (or AVIF); vector art stays SVG.
+    const src = (m[0].match(/\bsrc="([^"]+)"/) || [])[1] || '';
+    if (/\.(png|jpe?g|gif)(\?|$)/i.test(src)) p(`img should be WebP, not ${src}`);
   }
   for (const m of html.matchAll(/href="#([^"]+)"/g)) if (!html.includes(`id="${m[1]}"`)) p(`broken anchor #${m[1]}`);
   rows.push({ url, index: noindex ? 'noindex' : 'index', title: title.length, desc: desc.length, schema: types.filter((t) => !['Organization', 'WebSite'].includes(t)).join('+'), kb: Math.round(html.length / 1024) });
