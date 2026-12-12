@@ -4,7 +4,10 @@
 
 [build.environment]
   NODE_VERSION = "24"
-  # SITE_URL = "https://www.your-domain.com"   # optional: overrides site.config.mjs
+  # Temporary hosting: with no SITE_URL, Netlify builds use the *.netlify.app address
+  # and every page is noindex (STAGING mode in site.config.mjs), so Google won't
+  # index this copy. Only set SITE_URL here if Netlify becomes the real home.
+  # SITE_URL = "https://www.your-domain.com"
 
 [[headers]]
   for = "/_astro/*"

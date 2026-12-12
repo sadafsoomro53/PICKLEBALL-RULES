@@ -5,6 +5,7 @@
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { STAGING } from '../site.config.mjs';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
@@ -54,8 +55,11 @@ for (const f of files) {
   if (answered && !types.includes('FAQPage')) p('answered FAQ but no FAQPage schema');
   if (types.includes('FAQPage') && !answered) p('FAQPage schema without visible answers');
   const inSitemap = sitemap.includes(`<loc>${site + url}</loc>`);
-  if (noindex && inSitemap) p('noindex page is in sitemap');
-  if (!noindex && !inSitemap) p('indexable page missing from sitemap');
+  if (STAGING) { if (!robots.includes('noindex')) p('staging page is not noindex'); }
+  else {
+    if (noindex && inSitemap) p('noindex page is in sitemap');
+    if (!noindex && !inSitemap) p('indexable page missing from sitemap');
+  }
   // Links
   const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
   const internal = [...main.matchAll(/<a [^>]*href="(\/[^"#]*)(#[^"]*)?"/g)].map((m) => m[1]);

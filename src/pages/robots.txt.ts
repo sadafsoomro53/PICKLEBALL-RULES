@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { abs } from '../lib/schema';
+import { STAGING } from '../../site.config.mjs';
 
 // Search engines and AI search/answer crawlers are all welcome: this is
 // public educational content and we want it cited.
@@ -7,6 +8,8 @@ const aiBots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-
   'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot'];
 
 export const GET: APIRoute = () => {
+  // Temporary copy: crawlers may read pages (so they see noindex) but get no sitemap.
+  if (STAGING) return new Response('# Temporary copy of the site: every page is noindex.\nUser-agent: *\nAllow: /\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
   const body = [
     'User-agent: *',
     'Allow: /',

@@ -65,3 +65,7 @@ Then run the workflow from the **Actions** tab (or push a commit). `public/.htac
 1. Set `SITE_URL`, redeploy, and confirm `https://your-domain/sitemap.xml` and `/robots.txt`.
 2. Add the property in Google Search Console and submit `sitemap.xml`. Then inspect `/pickleball-rules/` and request indexing.
 3. Do the same in Bing Webmaster Tools; Bing feeds Copilot and ChatGPT search.
+
+## Temporary hosting on Netlify (staging)
+
+Import the GitHub repo at app.netlify.com ("Add new site" > "Import an existing project"). `netlify.toml` already has the build settings. Leave `SITE_URL` unset there: the build then uses the `*.netlify.app` address and switches on **STAGING** mode, so every page is `noindex, nofollow` and `robots.txt` has no sitemap. The Hostinger build from GitHub Actions is never in staging mode. Force staging anywhere with `STAGING=1`.
