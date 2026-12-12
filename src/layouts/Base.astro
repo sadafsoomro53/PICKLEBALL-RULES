@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { Font } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_NAME, DEFAULT_OG_IMAGE } from '../../site.config.mjs';
@@ -27,6 +28,8 @@ const ogImage = abs(image);
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <Font cssVariable="--font-body" preload />
+  <Font cssVariable="--font-heading" preload />
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
@@ -62,5 +65,28 @@ const ogImage = abs(image);
     <slot />
   </main>
   <Footer />
+  <!-- Pickleball cursor: desktop mouse only, skipped for reduced motion. ~0.8 KB, no library. -->
+  <script is:inline>
+    (() => {
+      if (!matchMedia('(hover:hover) and (pointer:fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const d = document, b = d.body, dot = d.createElement('div'), ring = d.createElement('div');
+      dot.className = 'pb-cursor'; ring.className = 'pb-trail'; dot.ariaHidden = ring.ariaHidden = 'true';
+      b.append(ring, dot);
+      let x = -99, y = -99, rx = x, ry = y, raf = 0;
+      const tick = () => {
+        rx += (x - rx) * 0.18; ry += (y - ry) * 0.18;
+        dot.style.transform = `translate3d(${x}px,${y}px,0)`;
+        ring.style.transform = `translate3d(${rx}px,${ry}px,0)`;
+        raf = Math.abs(x - rx) + Math.abs(y - ry) > 0.3 ? requestAnimationFrame(tick) : 0;
+      };
+      addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        x = e.clientX; y = e.clientY; b.classList.add('pb-on');
+        b.classList.toggle('pb-hover', !!e.target.closest('a,button,summary'));
+        if (!raf) raf = requestAnimationFrame(tick);
+      }, { passive: true });
+      d.addEventListener('mouseleave', () => b.classList.remove('pb-on'));
+    })();
+  </script>
 </body>
 </html>

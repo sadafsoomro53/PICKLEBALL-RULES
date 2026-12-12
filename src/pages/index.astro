@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import BounceBall from '../components/BounceBall.astro';
 import { categories, PILLAR_URL } from '../lib/pages';
 import { graph, organization, website, webPage } from '../lib/schema';
 import { SITE_NAME } from '../../site.config.mjs';
@@ -9,20 +10,41 @@ const description = 'Learn every pickleball rule in plain English: serving, the 
 const jsonLd = graph(webPage({ url: '/', name: title, description }), organization(), website());
 ---
 <Base title={title} description={description} url="/" jsonLd={jsonLd}>
-  <section class="hero">
-    <div class="wrap">
-      <h1>Learn pickleball rules the way a coach teaches them</h1>
-      <p>Welcome to {SITE_NAME}! Whether you are stepping on court for the first time or settling a debate at open play, every rule here is explained in plain English and checked against the 2026 USA Pickleball rulebook.</p>
-      <p><a class="btn" href={PILLAR_URL}>Start with the complete rules guide</a></p>
+  <section class="hero court-bg">
+    <BounceBall />
+    <div class="wrap hero-grid">
+      <div>
+      <p class="eyebrow">Updated for the 2026 rulebook</p>
+      <h1>Learn pickleball rules the way a <em>coach</em> teaches them</h1>
+      <p>Welcome to {SITE_NAME}! Whether you are stepping on court for the first time or settling a debate at open play, every rule here is explained in plain English, one lesson at a time.</p>
+      <div class="actions">
+        <a class="btn" href={PILLAR_URL}>Start the complete guide →</a>
+        <a class="btn ghost" href="/pickleball-rules/how-to-play-pickleball/">New? How to play</a>
+      </div>
+      <ul class="stats">
+        <li><b>11</b><span>points to win, by 2</span></li>
+        <li><b>7 ft</b><span>kitchen on each side</span></li>
+        <li><b>2</b><span>bounces before volleys</span></li>
+        <li><b>20×44</b><span>feet of court</span></li>
+      </ul>
+      </div>
+      <div class="hero-court" aria-hidden="true">
+        <div class="court-tilt">
+          <img src="/images/pickleball-court-diagram.svg" alt="" width="880" height="440" decoding="async" />
+          <span class="rally"><span class="rally-y"><span class="rally-ball"></span></span></span>
+        </div>
+      </div>
     </div>
   </section>
   <section class="section">
     <div class="wrap">
-      <h2 style="margin-top:0">Pick your lesson</h2>
-      <p>Work through the topics in order, or jump straight to the rule that's puzzling you.</p>
-      <ul class="cards">
-        {cats.map((c) => (
-          <li><a class="card" href={c.data.url}><strong>{c.data.crumb}</strong><span>{c.data.metaDescription}</span></a></li>
+      <div class="section-head">
+        <h2>Pick your lesson</h2>
+        <p>Work through the topics in order, or jump straight to the rule that's puzzling you.</p>
+      </div>
+      <ul class="cards four">
+        {cats.map((c, i) => (
+          <li><a class="card" href={c.data.url}><span class="num">LESSON {String(i + 1).padStart(2, '0')}</span><strong>{c.data.crumb}</strong><span class="desc">{c.data.metaDescription}</span></a></li>
         ))}
       </ul>
     </div>

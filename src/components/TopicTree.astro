@@ -1,0 +1,28 @@
+---
+import { getRulePages, PILLAR_URL } from '../lib/pages';
+const current = Astro.url.pathname;
+const all = await getRulePages();
+const pillar = all.find((p) => p.data.url === PILLAR_URL)!;
+const cats = all.filter((p) => p.data.level === 2);
+const kids = (url: string) => all.filter((p) => p.data.parent === url && p.data.level === 3);
+const cur = (url: string) => (current === url ? 'page' : undefined);
+---
+<nav aria-label="All rules lessons">
+  <p class="side-title">Rules lessons</p>
+  <ul class="tree">
+    <li class="pillar"><a href={pillar.data.url} aria-current={cur(pillar.data.url)}>Complete rules guide</a></li>
+    {cats.map((c) => (
+      <li>
+        <a href={c.data.url} aria-current={cur(c.data.url)}>{c.data.crumb}{c.data.draft && <span class="draft-dot" title="Lesson in progress" />}</a>
+        {kids(c.data.url).length > 0 && (
+          <ul>
+            {kids(c.data.url).map((k) => (
+              <li><a href={k.data.url} aria-current={cur(k.data.url)}>{k.data.crumb}{k.data.draft && <span class="draft-dot" title="Lesson in progress" />}</a></li>
+            ))}
+          </ul>
+        )}
+      </li>
+    ))}
+  </ul>
+  <div class="side-help"><strong>Got a rules question?</strong>Ask me on the <a href="/contact/">contact page</a> and I'll explain it the way I would on court.</div>
+</nav>

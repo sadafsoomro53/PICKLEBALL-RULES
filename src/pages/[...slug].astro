@@ -2,6 +2,9 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import TopicTree from '../components/TopicTree.astro';
+import QuickRules from '../components/QuickRules.astro';
+import BounceBall from '../components/BounceBall.astro';
 import { getRulePages, getInfoPages, childrenOf, byUrl, trail, PILLAR_URL, type RulePage, type InfoPage } from '../lib/pages';
 import { extractFaqs } from '../lib/faq';
 import { article, breadcrumbList, faqPage, graph, organization, website, webPage } from '../lib/schema';
@@ -72,6 +75,7 @@ if (kind === 'rule') {
 }
 const toc = headings.filter((h) => h.depth === 2);
 const isRule = kind === 'rule';
+const levelLabel = isRule ? (entry.data.level === 1 ? 'Complete guide' : entry.data.level === 2 ? 'Rules topic' : 'Lesson') : null;
 ---
 <Base
   title={d.metaTitle}
@@ -83,30 +87,55 @@ const isRule = kind === 'rule';
   published={d.datePublished}
   modified={d.dateModified}
 >
-  <div class="wrap">
-    <article class="article">
-      <Breadcrumbs items={crumbs} />
-      <header class="article-header">
+  <header class="page-head court-bg">
+    <BounceBall small />
+    <div class="layout-wrap">
+      <div class="inner" style="margin:0 auto">
+        <Breadcrumbs items={crumbs} />
         <h1>{d.title}</h1>
         {isRule && (
-          <p class="meta">
-            <span>Updated <time datetime={(d.dateModified || d.datePublished)?.toISOString().slice(0, 10)}>{fmtDate(d.dateModified || d.datePublished)}</time></span>
-            {!d.draft && <span>{minutes} min read</span>}
-            <span>Checked against the 2026 USA Pickleball rulebook</span>
-          </p>
+          <ul class="chips">
+            <li class="hl">{levelLabel}</li>
+            <li>Updated <time datetime={(d.dateModified || d.datePublished)?.toISOString().slice(0, 10)}>{fmtDate(d.dateModified || d.datePublished)}</time></li>
+            {!d.draft && <li>{minutes} min read</li>}
+            <li>2026 USA Pickleball rulebook</li>
+          </ul>
         )}
-      </header>
-      {d.draft && (
-        <p class="draft-note"><strong>Lesson in progress.</strong> The outline is set and the full lesson is on its way. Meanwhile, the <a href={PILLAR_URL}>complete pickleball rules guide</a> covers the essentials.</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout-wrap">
+    <div class:list={['layout', { three: isRule }]}>
+      {isRule && <aside class="side-left"><div class="side-sticky"><TopicTree /></div></aside>}
+
+      <article class="article">
+        {d.draft && (
+          <div class="draft-note"><span><strong>Lesson in progress.</strong> The outline is set and the full lesson is on its way. Meanwhile, the <a href={PILLAR_URL}>complete pickleball rules guide</a> covers the essentials.</span></div>
+        )}
+        {isRule && toc.length >= 5 && (
+          <details class="toc">
+            <summary>In this lesson ({toc.length} sections)</summary>
+            <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          </details>
+        )}
+        {isRule ? <Content /> : <Fragment set:html={infoHtml} />}
+      </article>
+
+      {isRule && (
+        <aside class="side-right">
+          <div class="side-sticky">
+            {toc.length > 0 && (
+              <nav aria-label="On this page">
+                <p class="side-title">On this page</p>
+                <ol class="toc-list">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+              </nav>
+            )}
+            <QuickRules />
+          </div>
+        </aside>
       )}
-      {isRule && toc.length >= 5 && (
-        <details class="toc">
-          <summary>In this lesson ({toc.length} sections)</summary>
-          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
-        </details>
-      )}
-      {isRule ? <Content /> : <Fragment set:html={infoHtml} />}
-    </article>
+    </div>
 
     {related && (
       <nav class="related" aria-labelledby="related-heading">
@@ -114,11 +143,11 @@ const isRule = kind === 'rule';
         {related.items.length > 0 && (
           <ul class="cards">
             {related.items.map((it) => (
-              <li><a class="card" href={it.url}><strong>{it.name}</strong><span>{it.desc}</span></a></li>
+              <li><a class="card" href={it.url}><strong>{it.name}</strong><span class="desc">{it.desc}</span></a></li>
             ))}
           </ul>
         )}
-        {related.back?.map((b) => <p style="margin-top:1rem"><a class="back-link" href={b.url}>← {b.name}</a></p>)}
+        {related.back?.map((b) => <a class="back-link" href={b.url}>← {b.name}</a>)}
       </nav>
     )}
   </div>

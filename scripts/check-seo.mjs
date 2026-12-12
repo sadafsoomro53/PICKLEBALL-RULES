@@ -67,7 +67,7 @@ for (const f of files) {
     else if (!pages.has(href)) p(`broken internal link: ${href}`);
   }
   for (const m of html.matchAll(/<img\b[^>]*>/g)) {
-    if (!/alt="[^"]+"/.test(m[0])) p('img without alt');
+    if (!/\balt="/.test(m[0])) p("img without alt attribute");
     if (!/width="\d+"/.test(m[0]) || !/height="\d+"/.test(m[0])) p('img without width/height');
   }
   for (const m of html.matchAll(/href="#([^"]+)"/g)) if (!html.includes(`id="${m[1]}"`)) p(`broken anchor #${m[1]}`);

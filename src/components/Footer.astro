@@ -1,4 +1,5 @@
 ---
+import Logo from './Logo.astro';
 import { categories } from '../lib/pages';
 import { SITE_NAME, SITE_TAGLINE } from '../../site.config.mjs';
 const cats = await categories();
@@ -7,6 +8,10 @@ const year = new Date().getFullYear();
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><Logo size={32} />{SITE_NAME}</a>
+        <p>{SITE_TAGLINE}</p>
+      </div>
       <nav aria-label="Rules topics (footer)">
         <h2>Pickleball rules</h2>
         <ul>
@@ -24,6 +29,6 @@ const year = new Date().getFullYear();
         </ul>
       </nav>
     </div>
-    <p class="legal">© {year} {SITE_NAME}. {SITE_TAGLINE} Not affiliated with USA Pickleball. Always check the current official rulebook for sanctioned play.</p>
+    <p class="legal">© {year} {SITE_NAME}. Not affiliated with USA Pickleball. Always check the current official rulebook for sanctioned play.</p>
   </div>
 </footer>
