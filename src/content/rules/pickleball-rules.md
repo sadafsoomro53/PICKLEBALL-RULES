@@ -12,6 +12,14 @@ dateModified: 2026-12-12
 mainKeyword: pickleball rules
 supportingKeywords: [pickle ball rules, rules of pickleball, pickelball rules, pickleball rules for beginners, basic pickleball rules, rules for pickleball, what are the rules of pickleball, rules of pickle ball]
 targetWords: "2,500-3,500"
+quickAnswer: "Pickleball is played by 2 or 4 players on a 20-by-44-foot court, usually to 11 points (win by 2). Serve underhand and diagonally, let the serve and the return each bounce once, never volley while touching the 7-foot kitchen or its line, and remember that a ball on any line is in, except a serve that lands on the kitchen line."
+sources:
+  - name: "USA Pickleball Official Rulebook (PDF)"
+    url: "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf"
+  - name: "USA Pickleball rules website (rules and yearly changes)"
+    url: "https://rules.usapickleball.org/"
+  - name: "Sports & Fitness Industry Association (SFIA) participation reports"
+    url: "https://www.sfia.org/"
 ---
 Welcome to class! I have taught hundreds of new players, and I can promise you this: pickleball rules look tricky on paper, but they click within one or two games once you know the handful that matter. This guide gives you every rule of play, explained the way I teach it on court, and updated for the 2026 USA Pickleball rulebook.
 
@@ -89,6 +97,11 @@ Here is how a serve works. Every rally starts with a serve, and you get exactly 
 
 Serve diagonally crosscourt. The ball must clear the kitchen and land in the opposite service court, and any line except the kitchen line counts as in.
 
+<figure class="diagram anim">
+<img src="/images/anim/legal-serve.svg" alt="Animated diagram of a legal pickleball serve: the server stands behind the baseline and serves diagonally over the kitchen into the opposite service court" width="640" height="330" loading="lazy" decoding="async">
+<figcaption>Watch the serve: from behind the baseline, crosscourt, and past the kitchen. A serve landing in the kitchen or on its line is a fault.</figcaption>
+</figure>
+
 ### Volley serve vs drop serve {#volley-serve-vs-drop-serve}
 
 With a volley serve, you hit the ball out of the air. Since January 1, 2026, all three requirements must be met "clearly": a clear upward arc of the paddle, the paddle head clearly not above your wrist joint, and the ball clearly no higher than your waist at contact. If the referee can't tell, it's a fault.
@@ -120,6 +133,11 @@ I call this the patience rule, and it is the one my students forget most. The ba
 2. The receiver returns, and the serving team must let the return bounce.
 3. From the third shot on, either team may volley or play off the bounce.
 
+<figure class="diagram anim">
+<img src="/images/anim/two-bounce-rule.svg" alt="Animated diagram of the two-bounce rule: the serve bounces, the return bounces, then the receiving partner volleys at the kitchen line" width="640" height="330" loading="lazy" decoding="async">
+<figcaption>Bounce, bounce, then play: the serve and the return must each bounce before anyone volleys.</figcaption>
+</figure>
+
 This is why serving teams usually stay back at the baseline for their third shot. It also explains why the receiving team often rushes to the kitchen line right after the return.
 
 Want drills and the common mistakes I see? Read my full lesson on the [two-bounce rule](/pickleball-rules/kitchen-rules/two-bounce-rule/).
@@ -127,6 +145,11 @@ Want drills and the common mistakes I see? Read my full lesson on the [two-bounc
 ## The kitchen: non-volley zone rules {#kitchen-rules}
 
 Pickleball rules treat the kitchen line as part of the kitchen, which is the 7-foot zone on each side of the net. You may not volley while touching the kitchen, and this includes your feet, clothing and paddle.
+
+<figure class="diagram anim">
+<img src="/images/anim/kitchen-volley-rule.svg" alt="Animated side view of the kitchen rule: a volley with both feet behind the kitchen line is legal, a volley with a foot on the line is a fault" width="640" height="300" loading="lazy" decoding="async">
+<figcaption>Both feet behind the line: legal volley. Toe on the kitchen line: fault.</figcaption>
+</figure>
 
 ### What you can do in the kitchen {#what-you-can-do-in-the-kitchen}
 
@@ -227,6 +250,8 @@ From my lessons, these are the errors I correct most often:
 
 Pickleball rules are the same at open play and in tournaments, but how they are enforced differs. At open play, you call your own lines, the score and your own kitchen faults, and you play on your honor. Many rec groups also play one game to 11 and rotate players in from the paddle stack.
 
+New to open play? My [pickleball etiquette and safety guide](/pickleball-rules/etiquette-and-safety/) covers the paddle stack, calling balls on court and the unwritten rules every group expects you to know.
+
 Tournaments follow the official rulebook strictly, with referees calling serve legality and the 10-second clock. Etiquette matters at both levels: tap paddles at the net after each game, call lines fairly, and wait for a rally to end before walking behind a court.
 
 ## Quick summary: the 10 rules you'll actually use {#quick-rules-summary}
@@ -243,6 +268,8 @@ This is the first-timer's sequence I give every new class. Here are all pickleba
 8. Play games to 11, and win by 2.
 9. A ball on the line is in, except a serve on the kitchen line.
 10. When in doubt, call it in.
+
+Want this on paper? Print my free [pickleball rules cheat sheet](/pickleball-rules/cheat-sheet/), with a rules-by-situation table you can keep in your bag. And if a term like Erne, dink or side-out is new to you, check the [pickleball glossary](/pickleball-rules/glossary/).
 
 ## Frequently asked questions (FAQ) {#faq}
 

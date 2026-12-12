@@ -23,6 +23,10 @@ const rules = defineCollection({
     mainKeyword: z.string(),
     supportingKeywords: z.array(z.string()).default([]),
     targetWords: z.string().optional(),
+    resource: z.boolean().default(false), // glossary, etiquette, cheat sheet: not in the header nav
+    printable: z.boolean().default(false), // shows a Print / Save as PDF button
+    quickAnswer: z.string().optional(), // answer-first box under the H1
+    sources: z.array(z.object({ name: z.string(), url: z.string().url() })).default([]),
   }),
 });
 

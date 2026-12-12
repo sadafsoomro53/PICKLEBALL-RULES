@@ -24,7 +24,11 @@ export async function childrenOf(url: string) {
 }
 
 export async function categories() {
-  return (await getRulePages()).filter((p) => p.data.level === 2);
+  return (await getRulePages()).filter((p) => p.data.level === 2 && !p.data.resource);
+}
+
+export async function resources() {
+  return (await getRulePages()).filter((p) => p.data.resource && !p.data.draft);
 }
 
 /** Ancestors from the home page down to (and including) the given page. */

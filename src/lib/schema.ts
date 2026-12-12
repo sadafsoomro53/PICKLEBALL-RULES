@@ -1,4 +1,4 @@
-import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } from '../../site.config.mjs';
+import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE, AUTHOR } from '../../site.config.mjs';
 import type { Faq } from './faq';
 
 export const abs = (path: string) => new URL(path, SITE_URL + '/').href;
@@ -34,7 +34,7 @@ export const breadcrumbList = (items: { name: string; url: string }[]) => ({
 
 export const article = (o: {
   url: string; headline: string; description: string; image?: string;
-  datePublished?: Date; dateModified?: Date; keywords?: string[]; about?: string;
+  datePublished?: Date; dateModified?: Date; keywords?: string[]; about?: string; citation?: string[];
 }) => ({
   '@type': 'Article',
   '@id': abs(o.url) + '#article',
@@ -45,9 +45,12 @@ export const article = (o: {
   inLanguage: 'en-US',
   datePublished: o.datePublished?.toISOString(),
   dateModified: (o.dateModified || o.datePublished)?.toISOString(),
-  author: { '@id': ORG_ID },
+  author: AUTHOR.name
+    ? { '@type': 'Person', name: AUTHOR.name, url: abs(AUTHOR.url), description: AUTHOR.credentials || undefined }
+    : { '@id': ORG_ID },
   publisher: { '@id': ORG_ID },
   isPartOf: { '@id': SITE_ID },
+  citation: o.citation?.length ? o.citation : undefined,
   about: o.about ? { '@type': 'Thing', name: o.about } : undefined,
   keywords: o.keywords?.length ? o.keywords.join(', ') : undefined,
 });

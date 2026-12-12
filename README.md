@@ -23,6 +23,10 @@ Open `site.config.mjs` and change `SITE_URL` (no trailing slash). Alternatively,
 ## Content
 
 - `src/content/rules/`: the pillar (`pickleball-rules.md`), 8 category pages (level 2) and 9 posts (level 3). The `url` field in each file sets its URL.
+- `src/content/rules/resources/`: glossary, etiquette and safety, and the printable cheat sheet (`resource: true` keeps them out of the header nav).
+- Optional front matter: `quickAnswer` (answer-first box), `sources` (cited links plus Article `citation`), `printable` (Print / Save as PDF button).
+- **Author box:** fill in `AUTHOR` in `site.config.mjs` with a real coach to show the byline and Person schema. It stays hidden while empty.
+- **Animations:** `python scripts/make-animations.py` regenerates the animated SVG diagrams in `public/images/anim/`.
 - `original-article/`: the article exactly as delivered (reference only; the site does not read it).
 - `src/content/info/`: About, Contact, Privacy Policy, Terms.
 - Front matter: `title` (H1), `metaTitle`, `metaDescription`, `crumb` (nav and breadcrumb label), `level`, `parent`, `draft`, keywords and dates.

@@ -22,6 +22,11 @@ Every point starts with the serve, so this is where I spend the first lesson wit
 
 ## The 6 rules of a legal serve
 
+<figure class="diagram anim">
+<img src="/images/anim/legal-serve.svg" alt="Animated diagram of a legal serve: from behind the baseline, diagonally over the kitchen into the opposite service court" width="640" height="330" loading="lazy" decoding="async">
+<figcaption>A legal serve: crosscourt and past the kitchen.</figcaption>
+</figure>
+
 Once you know what's legal, build your technique with my lesson on [how to serve in pickleball](/pickleball-rules/serving-rules/how-to-serve/).
 
 ## Volley serve vs drop serve

@@ -1,9 +1,10 @@
 ---
-import { getRulePages, PILLAR_URL } from '../lib/pages';
+import { getRulePages, resources, PILLAR_URL } from '../lib/pages';
 const current = Astro.url.pathname;
 const all = await getRulePages();
 const pillar = all.find((p) => p.data.url === PILLAR_URL)!;
-const cats = all.filter((p) => p.data.level === 2);
+const cats = all.filter((p) => p.data.level === 2 && !p.data.resource);
+const res = await resources();
 const kids = (url: string) => all.filter((p) => p.data.parent === url && p.data.level === 3);
 const cur = (url: string) => (current === url ? 'page' : undefined);
 ---
@@ -24,5 +25,13 @@ const cur = (url: string) => (current === url ? 'page' : undefined);
       </li>
     ))}
   </ul>
+  {res.length > 0 && (
+    <>
+      <p class="side-title" style="margin-top:1.25rem">Free resources</p>
+      <ul class="tree">
+        {res.map((r) => <li><a href={r.data.url} aria-current={cur(r.data.url)}>{r.data.crumb}</a></li>)}
+      </ul>
+    </>
+  )}
   <div class="side-help"><strong>Got a rules question?</strong>Ask me on the <a href="/contact/">contact page</a> and I'll explain it the way I would on court.</div>
 </nav>

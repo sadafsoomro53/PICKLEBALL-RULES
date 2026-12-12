@@ -5,10 +5,10 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import TopicTree from '../components/TopicTree.astro';
 import QuickRules from '../components/QuickRules.astro';
 import BounceBall from '../components/BounceBall.astro';
-import { getRulePages, getInfoPages, childrenOf, byUrl, trail, PILLAR_URL, type RulePage, type InfoPage } from '../lib/pages';
+import { getRulePages, getInfoPages, childrenOf, byUrl, trail, resources, PILLAR_URL, type RulePage, type InfoPage } from '../lib/pages';
 import { extractFaqs } from '../lib/faq';
 import { article, breadcrumbList, faqPage, graph, organization, website, webPage } from '../lib/schema';
-import { CONTACT_EMAIL } from '../../site.config.mjs';
+import { CONTACT_EMAIL, AUTHOR } from '../../site.config.mjs';
 
 export async function getStaticPaths() {
   const rules = await getRulePages();
@@ -30,6 +30,7 @@ let Content: any = null;
 let headings: { depth: number; slug: string; text: string }[] = [];
 let related: { heading: string; items: { url: string; name: string; desc: string }[]; back?: { url: string; name: string }[] } | null = null;
 let minutes = 0;
+let resourceCards: { url: string; name: string; desc: string }[] = [];
 let infoHtml = '';
 
 if (kind === 'rule') {
@@ -41,7 +42,8 @@ if (kind === 'rule') {
   minutes = Math.max(1, Math.round((entry.body || '').replace(/<!--[\s\S]*?-->/g, '').split(/\s+/).length / 230));
   const nodes: object[] = [
     article({ url: d.url, headline: d.title, description: d.metaDescription, datePublished: d.datePublished,
-      dateModified: d.dateModified, keywords: [entry.data.mainKeyword, ...entry.data.supportingKeywords.slice(0, 5)], about: 'Pickleball' }),
+      dateModified: d.dateModified, keywords: [entry.data.mainKeyword, ...entry.data.supportingKeywords.slice(0, 5)], about: 'Pickleball',
+      citation: entry.data.sources.map((x) => x.url) }),
     breadcrumbList(crumbs),
   ];
   if (faqs.length) nodes.push(faqPage(d.url, faqs));
@@ -49,8 +51,13 @@ if (kind === 'rule') {
 
   // Hub-and-spoke navigation block under every lesson.
   const card = (p: RulePage) => ({ url: p.data.url, name: p.data.crumb, desc: p.data.metaDescription });
+  const res = await resources();
   if (entry.data.level === 1) {
-    related = { heading: 'Every rule topic, one lesson at a time', items: (await childrenOf(d.url)).map(card) };
+    related = { heading: 'Every rule topic, one lesson at a time', items: (await childrenOf(d.url)).filter((p) => !p.data.resource).map(card) };
+    resourceCards = res.map(card);
+  } else if (entry.data.resource) {
+    related = { heading: 'More free resources', items: res.filter((p) => p.id !== entry.id).map(card),
+      back: [{ url: PILLAR_URL, name: 'Back to the complete pickleball rules guide' }] };
   } else if (entry.data.level === 2) {
     const kids = await childrenOf(d.url);
     related = {
@@ -99,6 +106,7 @@ const levelLabel = isRule ? (entry.data.level === 1 ? 'Complete guide' : entry.d
             <li>Updated <time datetime={(d.dateModified || d.datePublished)?.toISOString().slice(0, 10)}>{fmtDate(d.dateModified || d.datePublished)}</time></li>
             {!d.draft && <li>{minutes} min read</li>}
             <li>2026 USA Pickleball rulebook</li>
+            {isRule && entry.data.printable && <li class="no-print"><button type="button" class="print-btn" onclick="window.print()">🖨 Print / Save as PDF</button></li>}
           </ul>
         )}
       </div>
@@ -113,6 +121,12 @@ const levelLabel = isRule ? (entry.data.level === 1 ? 'Complete guide' : entry.d
         {d.draft && (
           <div class="draft-note"><span><strong>Lesson in progress.</strong> The outline is set and the full lesson is on its way. Meanwhile, the <a href={PILLAR_URL}>complete pickleball rules guide</a> covers the essentials.</span></div>
         )}
+        {isRule && entry.data.quickAnswer && (
+          <aside class="quick-answer" aria-label="Quick answer">
+            <p class="qa-label">Quick answer</p>
+            <p>{entry.data.quickAnswer}</p>
+          </aside>
+        )}
         {isRule && toc.length >= 5 && (
           <details class="toc">
             <summary>In this lesson ({toc.length} sections)</summary>
@@ -120,6 +134,20 @@ const levelLabel = isRule ? (entry.data.level === 1 ? 'Complete guide' : entry.d
           </details>
         )}
         {isRule ? <Content /> : <Fragment set:html={infoHtml} />}
+        {isRule && AUTHOR.name && (
+          <aside class="author-box" aria-label="About the author">
+            <p class="qa-label">Written by</p>
+            <p><a href={AUTHOR.url}><strong>{AUTHOR.name}</strong></a>{AUTHOR.credentials && <span>, {AUTHOR.credentials}</span>}</p>
+            {AUTHOR.bio && <p>{AUTHOR.bio}</p>}
+          </aside>
+        )}
+        {isRule && entry.data.sources.length > 0 && (
+          <aside class="sources" aria-labelledby="sources-heading">
+            <h2 id="sources-heading">Sources</h2>
+            <ul>{entry.data.sources.map((x) => <li><a href={x.url} rel="noopener" target="_blank">{x.name}</a></li>)}</ul>
+            <p>Rules are checked against the current USA Pickleball rulebook. Spotted something out of date? <a href="/contact/">Tell me</a>.</p>
+          </aside>
+        )}
       </article>
 
       {isRule && (
@@ -148,6 +176,16 @@ const levelLabel = isRule ? (entry.data.level === 1 ? 'Complete guide' : entry.d
           </ul>
         )}
         {related.back?.map((b) => <a class="back-link" href={b.url}>← {b.name}</a>)}
+      </nav>
+    )}
+    {resourceCards.length > 0 && (
+      <nav class="related" aria-labelledby="resources-heading">
+        <h2 id="resources-heading">Free resources</h2>
+        <ul class="cards">
+          {resourceCards.map((it) => (
+            <li><a class="card" href={it.url}><strong>{it.name}</strong><span class="desc">{it.desc}</span></a></li>
+          ))}
+        </ul>
       </nav>
     )}
   </div>

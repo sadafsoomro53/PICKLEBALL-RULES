@@ -367,3 +367,135 @@ figcaption { font-size: .88rem; color: var(--muted); margin-top: .6rem; text-ali
 .tree a[aria-current="page"], .tree .pillar > a[aria-current="page"] { background: var(--green-800); color: #fff; }
 .card .num { align-self: flex-start; color: var(--green-950); background: var(--ball); padding: .15rem .55rem; border-radius: 999px; font-size: .72rem; }
 .side-right .toc-list a::before, .toc-side a::before { color: var(--green-600); }
+
+/* ---------- Quick answer, sources, author, print ---------- */
+.quick-answer, .author-box {
+  border-radius: var(--radius); padding: 1.05rem 1.25rem; margin: 0 0 2rem;
+  background: linear-gradient(135deg, #fbffe9, var(--green-50)); border: 1px solid #e3efb7; border-left: 5px solid var(--ball-600);
+}
+.quick-answer p, .author-box p { margin: 0; }
+.quick-answer p + p { margin-top: .25rem; font-size: 1.05rem; color: #22302a; }
+.qa-label { font: 800 .75rem var(--heading); letter-spacing: .1em; text-transform: uppercase; color: var(--green-700); margin-bottom: .35rem !important; }
+.author-box { margin-top: 2.5rem; border-left-color: var(--green-600); background: var(--green-50); border-color: var(--green-100); }
+.author-box p + p { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+.sources { margin-top: 2.5rem; padding: 1.1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-soft); font-size: .93rem; }
+.sources h2 { font-size: 1.05rem; margin: 0 0 .5rem; padding: 0; }
+.sources h2::before { display: none; }
+.sources ul { margin-bottom: .6rem; }
+.sources p { margin: 0; color: var(--muted); }
+.print-btn {
+  font: 700 .84rem var(--body); color: var(--green-950); background: #fff; border: 0; border-radius: 999px;
+  padding: .25rem .8rem; cursor: pointer; min-height: 30px;
+}
+.print-btn:hover { background: var(--ball); }
+.chips li.no-print { padding: 0; border: 0; background: none; }
+figure.anim img { background: #effaf4; }
+
+/* Glossary */
+.glossary { margin: 0 0 1.5rem; display: grid; gap: .1rem; }
+.glossary dt { font-family: var(--heading); font-weight: 800; color: var(--green-800); margin-top: 1rem; font-size: 1.05rem; scroll-margin-top: 1rem; }
+.glossary dd { margin: .2rem 0 0; padding-left: 1rem; border-left: 3px solid var(--green-100); color: #22302a; }
+
+/* Cheat sheet grid */
+.sheet-grid { display: grid; gap: 1rem; grid-template-columns: 1fr; margin: 1rem 0 1.5rem; }
+@media (min-width: 40rem) { .sheet-grid { grid-template-columns: 1fr 1fr; } }
+.sheet-grid section { border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem .4rem; background: #fff; box-shadow: var(--shadow-sm); }
+.sheet-grid h3 { margin: 0 0 .5rem; font-size: 1.05rem; }
+.sheet-grid ul { margin-bottom: .5rem; font-size: .95rem; }
+
+/* ---------- Print: clean black-and-white handout ---------- */
+@media print {
+  @page { margin: 12mm; }
+  body { font-size: 10.5pt; line-height: 1.45; color: #000; }
+  .site-header, .site-footer, .side-left, .side-right, .related, .toc, .skip-link, .bounce-ball, .no-print,
+  .pb-cursor, .pb-trail, .draft-note, figure.anim, .breadcrumbs { display: none !important; }
+  .page-head { background: none !important; color: #000; padding: 0; }
+  .court-bg::before, .court-bg::after { display: none; }
+  .page-head h1 { color: #000; font-size: 20pt; margin: 0 0 4pt; }
+  .chips li { color: #000; background: none; border: 1px solid #999; }
+  .layout { display: block; padding: 0; }
+  .article { max-width: none; padding: 0; }
+  h2 { margin: 12pt 0 6pt; font-size: 13pt; color: #000; page-break-after: avoid; }
+  h2::before { display: none; }
+  .quick-answer, .sources, .sheet-grid section { box-shadow: none; background: none; border: 1px solid #999; }
+  .sheet-grid { grid-template-columns: 1fr 1fr 1fr; gap: 6pt; }
+  .sheet-grid section { padding: 6pt 8pt; break-inside: avoid; }
+  .sheet-grid ul { font-size: 9.5pt; }
+  .table-wrap { box-shadow: none; overflow: visible; background: none; border-color: #999; }
+  thead th { background: #eee !important; color: #000; }
+  tr { break-inside: avoid; }
+  a { color: #000; text-decoration: none; }
+  .article ul > li::before { background: #000; box-shadow: none; }
+}
+
+/* ---------- Mobile touch & readability fixes ---------- */
+.toc a, .sources li a, .side-right .toc-list a { display: block; padding-top: .45rem; padding-bottom: .45rem; }
+.toc li, .sources li { margin-bottom: 0; }
+.card .num { font-size: .75rem; }
+@media (max-width: 40rem) {
+  body { font-size: 1.03rem; }
+  .wrap, .layout-wrap { padding: 0 1rem; }
+  .site-header .bar { padding-top: .6rem; padding-bottom: .45rem; }
+  .brand { font-size: 1rem; gap: .45rem; }
+  .brand svg { width: 26px; height: 26px; }
+  .all-rules { padding: .4rem .8rem; font-size: .85rem; }
+  .page-head { padding-bottom: 1.6rem; }
+  .page-head h1 { font-size: clamp(1.7rem, 7.5vw, 2.1rem); margin-top: .5rem; }
+  .chips li { font-size: .8rem; }
+  .hero { padding: 2.25rem 0 3rem; }
+  .hero h1 { font-size: clamp(2rem, 9vw, 2.5rem); }
+  .hero p { font-size: 1.05rem; }
+  .hero .actions .btn { flex: 1 1 100%; justify-content: center; }
+  .stats { gap: 1rem 1.5rem; display: grid; grid-template-columns: 1fr 1fr; }
+  .stats b { font-size: 1.45rem; }
+  h2 { margin-top: 2.25rem; }
+  .article > p:first-of-type { font-size: 1.08rem; }
+  .quick-answer { padding: .9rem 1rem; }
+  .card { padding: 1rem 1rem 2.4rem; }
+  .glossary dd { padding-left: .75rem; }
+  figure.diagram { margin-left: -.25rem; margin-right: -.25rem; }
+  .section { padding: 2.5rem 0; }
+}
+@media (max-width: 40rem) {
+  .hero .bounce-ball { top: 1.2rem; bottom: auto; right: 1rem; width: 36px; height: 36px; }
+  .page-head .bounce-ball { display: none; }
+  .card span.desc { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+}
+
+/* ---------- Rendering performance ---------- */
+/* Balance only the H1; balancing every heading is costly on long pages. */
+h2, h3, h4 { text-wrap: wrap; }
+/* Skip layout/paint work for below-the-fold blocks until they're near the viewport. */
+.site-footer, .related, .sources, .author-box { content-visibility: auto; contain-intrinsic-size: auto 600px; }
+.article > .table-wrap, .article > h2 ~ p, .article > h2 ~ ul, .article > h2 ~ ol, .article > figure, .sheet-grid section { content-visibility: auto; contain-intrinsic-size: auto 220px; }
+
+/* ---------- Device tuning ---------- */
+/* Tablets and up: show every topic (wraps to 2 rows) instead of a scrolling strip */
+@media (min-width: 48rem) {
+  .topic-nav ul { flex-wrap: wrap; mask-image: none; overflow: visible; }
+  .topic-nav a { padding: .45rem .75rem; }
+}
+/* Tablets: open the lesson contents by default style + two-column cards */
+@media (min-width: 48rem) and (max-width: 69.99rem) {
+  .cards.four { grid-template-columns: repeat(2, 1fr); }
+}
+/* Laptops (right sidebar only): keep a comfortable reading width */
+@media (min-width: 70rem) and (max-width: 87.99rem) {
+  .layout.three { gap: 2.5rem; }
+  .layout.three { grid-template-columns: minmax(0, 1fr) 16rem; max-width: 64rem; margin: 0 auto; }
+}
+/* Large desktops: slightly larger base size */
+@media (min-width: 120rem) { body { font-size: 1.125rem; } }
+/* Phones in landscape: shorter header bands */
+@media (max-height: 30rem) and (orientation: landscape) {
+  .hero { padding: 1.75rem 0 2rem; }
+  .page-head { padding-bottom: 1.25rem; }
+}
+
+/* Keep the page title aligned with the article column at every width */
+@media (min-width: 70rem) and (max-width: 87.99rem) {
+  .page-head .inner { max-width: 64rem; }
+  .page-head .inner > * { max-width: calc(64rem - 18.5rem); }
+  .page-head .inner > .breadcrumbs, .page-head .inner > .chips { max-width: none; }
+}
+@media (min-width: 70rem) and (max-width: 87.99rem) { .layout.three .article { margin-left: 0; } }

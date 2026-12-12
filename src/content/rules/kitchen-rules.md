@@ -26,6 +26,11 @@ The kitchen is the rule that makes pickleball pickleball. Master it and your net
 
 ## The core kitchen rules
 
+<figure class="diagram anim">
+<img src="/images/anim/kitchen-volley-rule.svg" alt="Animated side view: a volley with both feet behind the kitchen line is legal; a toe on the line is a fault" width="640" height="300" loading="lazy" decoding="async">
+<figcaption>Both feet behind the line: legal. Toe on the line: fault.</figcaption>
+</figure>
+
 The kitchen and the [two-bounce rule](/pickleball-rules/kitchen-rules/two-bounce-rule/) work together to keep players off the net early in a rally.
 
 ## When you can step in

@@ -1,8 +1,9 @@
 ---
 import Logo from './Logo.astro';
-import { categories } from '../lib/pages';
+import { categories, resources } from '../lib/pages';
 import { SITE_NAME, SITE_TAGLINE } from '../../site.config.mjs';
 const cats = await categories();
+const res = await resources();
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
@@ -22,6 +23,7 @@ const year = new Date().getFullYear();
       <nav aria-label="Site">
         <h2>{SITE_NAME}</h2>
         <ul>
+          {res.map((r) => <li><a href={r.data.url}>{r.data.crumb}</a></li>)}
           <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
           <li><a href="/privacy-policy/">Privacy Policy</a></li>

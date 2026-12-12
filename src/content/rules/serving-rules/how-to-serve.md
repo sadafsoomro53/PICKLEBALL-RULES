@@ -38,6 +38,11 @@ For the full rulebook view, read my lesson on [legal serve rules](/pickleball-ru
 
 ## Where to aim
 
+<figure class="diagram anim">
+<img src="/images/anim/legal-serve.svg" alt="Animated diagram of a legal serve landing deep in the diagonal service court" width="640" height="330" loading="lazy" decoding="async">
+<figcaption>Aim deep in the diagonal service court, well past the kitchen.</figcaption>
+</figure>
+
 <!-- Write this section. -->
 
 ## Common serving mistakes

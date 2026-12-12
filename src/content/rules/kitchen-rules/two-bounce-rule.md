@@ -22,6 +22,11 @@ I call this the patience rule. The serve bounces, the return bounces, and only t
 
 ## What is the two-bounce rule?
 
+<figure class="diagram anim">
+<img src="/images/anim/two-bounce-rule.svg" alt="Animated diagram of the two-bounce rule: serve bounces, return bounces, then volleys are allowed" width="640" height="330" loading="lazy" decoding="async">
+<figcaption>Bounce, bounce, then play.</figcaption>
+</figure>
+
 <!-- Write this section. -->
 
 ## Step by step: serve, return, third shot
