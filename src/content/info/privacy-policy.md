@@ -1,8 +1,8 @@
 ---
 url: /privacy-policy/
 title: Privacy Policy
-metaTitle: "Privacy Policy | Pickleball Rules Coach"
-metaDescription: "How Pickleball Rules Coach handles information when you visit the site: what we collect, why we collect it and the choices you have."
+metaTitle: "Privacy Policy | Pickleball Rules"
+metaDescription: "How Pickleball Rules handles information when you visit the site: what we collect, why we collect it and the choices you have."
 crumb: Privacy Policy
 datePublished: 2026-12-12
 dateModified: 2026-12-12
@@ -10,7 +10,7 @@ dateModified: 2026-12-12
 
 *Last updated: December 12, 2026*
 
-This policy explains what information Pickleball Rules Coach ("we", "us") collects when you use this website, and how we use it.
+This policy explains what information Pickleball Rules ("we", "us") collects when you use this website, and how we use it.
 
 ## Information we collect
 

@@ -1,8 +1,8 @@
 ---
 url: /about/
-title: About Pickleball Rules Coach
-metaTitle: "About Us | Pickleball Rules Coach"
-metaDescription: "Who we are and why we explain pickleball rules the way a coach does on court: plain English, checked against the current USA Pickleball rulebook."
+title: About Pickleball Rules
+metaTitle: "About Us | Pickleball Rules"
+metaDescription: "Who we are and how we explain pickleball rules: plain English, real rally examples, checked against the current USA Pickleball rulebook."
 crumb: About
 datePublished: 2026-12-12
 dateModified: 2026-12-12
@@ -12,7 +12,7 @@ Welcome! This site exists for one reason: to help you understand pickleball rule
 
 ## How we teach the rules
 
-We explain every rule the way a good coach does on court. First what the rule says, then what it looks like in a real rally, then the mistakes we see most often. No legal jargon, no 70-page rulebook to wade through.
+We explain every rule in three steps. First what the rule says, then what it looks like in a real rally, then the mistakes we see most often. No legal jargon, no 70-page rulebook to wade through.
 
 ## Where our rules come from
 

@@ -2,7 +2,7 @@
 url: /pickleball-rules/glossary/
 title: "Pickleball Glossary: The Terms Every Player Should Know"
 metaTitle: "Pickleball Glossary: Terms, Lingo & Slang Explained (2026)"
-metaDescription: "Dink, Erne, side-out, kitchen, ATP and more: every pickleball term you'll hear on court, explained in plain English by a coach."
+metaDescription: "Dink, Erne, side-out, kitchen, ATP and more: every pickleball term you'll hear on court, explained in plain English."
 crumb: Glossary
 level: 2
 parent: /pickleball-rules/

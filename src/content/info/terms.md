@@ -1,8 +1,8 @@
 ---
 url: /terms/
 title: Terms of Use
-metaTitle: "Terms of Use | Pickleball Rules Coach"
-metaDescription: "The terms that apply when you use the Pickleball Rules Coach website, including how you may use our content and important limits on liability."
+metaTitle: "Terms of Use | Pickleball Rules"
+metaDescription: "The terms that apply when you use the Pickleball Rules website, including how you may use our content and important limits on liability."
 crumb: Terms
 datePublished: 2026-12-12
 dateModified: 2026-12-12

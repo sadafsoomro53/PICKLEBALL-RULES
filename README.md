@@ -1,4 +1,4 @@
-# Pickleball Rules Coach: Astro static site
+# Pickleball Rules: Astro static site
 
 A fast, SEO-focused static site about pickleball rules for a US audience. It's built with Astro 7 and Markdown content collections, and ships no client-side JavaScript.
 

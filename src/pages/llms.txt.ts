@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
     `- [${p.data.metaTitle}](${abs(p.data.url)}): ${p.data.metaDescription}`;
   const body = `# ${SITE_NAME}
 
-> Plain-English explanations of pickleball rules for US players, new learners and coaches, written in a coach's voice and checked against the current (2026) USA Pickleball Official Rulebook.
+> Plain-English explanations of pickleball rules for US players, new learners and coaches, written in plain English and checked against the current (2026) USA Pickleball Official Rulebook.
 
 Key facts: games are played to 11, win by 2 (side-out scoring); the serve is underhand and diagonal with one attempt; the two-bounce rule requires the serve and the return to bounce; you may not volley while touching the 7-foot non-volley zone (kitchen) or its line; a ball touching a line is in except a serve on the kitchen line.
 

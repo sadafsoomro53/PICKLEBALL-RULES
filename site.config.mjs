@@ -5,8 +5,8 @@
 // ---------------------------------------------------------------
 export const SITE_URL = (process.env.SITE_URL || 'https://www.example.com').replace(/\/+$/, '');
 
-export const SITE_NAME = 'Pickleball Rules Coach';
-export const SITE_TAGLINE = 'Every pickleball rule, taught the way a coach explains it on court.';
+export const SITE_NAME = 'Pickleball Rules';
+export const SITE_TAGLINE = 'Every pickleball rule, explained in plain English with real rally examples.';
 export const DEFAULT_OG_IMAGE = '/og/default.png';
 
 // AUTHOR BOX: fill in a REAL coach to show the author box and Person schema
