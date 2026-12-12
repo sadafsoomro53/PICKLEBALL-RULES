@@ -5,8 +5,8 @@ import { categories, PILLAR_URL } from '../lib/pages';
 import { graph, organization, website, webPage } from '../lib/schema';
 import { SITE_NAME } from '../../site.config.mjs';
 const cats = await categories();
-const title = 'Pickleball Rules Explained in Plain English (2026 Guide)';
-const description = 'Learn every pickleball rule in plain English: serving, the two-bounce rule, the kitchen, scoring, singles, doubles and line calls, updated for 2026.';
+const title = 'Pickleball Rules Explained in Plain English (2027 Guide)';
+const description = 'Learn every pickleball rule in plain English: serving, the two-bounce rule, the kitchen, scoring, singles, doubles and line calls. Your 2027 guide.';
 const jsonLd = graph(webPage({ url: '/', name: title, description }), organization(), website());
 ---
 <Base title={title} description={description} url="/" jsonLd={jsonLd}>
@@ -14,7 +14,7 @@ const jsonLd = graph(webPage({ url: '/', name: title, description }), organizati
     <BounceBall />
     <div class="wrap hero-grid">
       <div>
-      <p class="eyebrow">Updated for the 2026 rulebook</p>
+      <p class="eyebrow">2027 edition · current USA Pickleball rules</p>
       <h1>Learn pickleball rules the <em>easy</em> way</h1>
       <p>Welcome to {SITE_NAME}! Whether you are stepping on court for the first time or settling a debate at open play, every rule here is explained in plain English, one lesson at a time.</p>
       <div class="actions">

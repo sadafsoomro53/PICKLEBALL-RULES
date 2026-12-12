@@ -105,7 +105,7 @@ const levelLabel = isRule ? (entry.data.level === 1 ? 'Complete guide' : entry.d
             <li class="hl">{levelLabel}</li>
             <li>Updated <time datetime={(d.dateModified || d.datePublished)?.toISOString().slice(0, 10)}>{fmtDate(d.dateModified || d.datePublished)}</time></li>
             {!d.draft && <li>{minutes} min read</li>}
-            <li>2026 USA Pickleball rulebook</li>
+            <li>Current USA Pickleball rulebook</li>
             {isRule && entry.data.printable && <li class="no-print"><button type="button" class="print-btn" onclick="window.print()">🖨 Print / Save as PDF</button></li>}
           </ul>
         )}

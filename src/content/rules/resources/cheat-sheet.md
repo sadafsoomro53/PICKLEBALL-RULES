@@ -1,7 +1,7 @@
 ---
 url: /pickleball-rules/cheat-sheet/
 title: "Printable Pickleball Rules Cheat Sheet"
-metaTitle: "Printable Pickleball Rules Cheat Sheet (Free, 2026 Rules)"
+metaTitle: "Printable Pickleball Rules Cheat Sheet (Free, 2027 Edition)"
 metaDescription: "A free one-page pickleball rules cheat sheet you can print or save as PDF: court sizes, serve, two-bounce rule, kitchen, scoring and a rules-by-situation table."
 crumb: Cheat Sheet
 level: 2

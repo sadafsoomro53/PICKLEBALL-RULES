@@ -1,7 +1,7 @@
 ---
 url: /pickleball-rules/
-title: "Pickleball Rules: The Complete 2026 Guide for Beginners"
-metaTitle: "Pickleball Rules for Beginners: All Basic Rules Explained (2026)"
+title: "Pickleball Rules: The Complete 2027 Guide for Beginners"
+metaTitle: "Pickleball Rules for Beginners: All Basic Rules Explained (2027)"
 metaDescription: "Pickleball rules for beginners explained: serve, two-bounce rule, kitchen, scoring, faults and 2026 changes."
 crumb: Pickleball Rules
 level: 1
