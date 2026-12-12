@@ -1,26 +1,61 @@
 ---
 import Logo from './Logo.astro';
-import { categories } from '../lib/pages';
+import { categories, resources, PILLAR_URL } from '../lib/pages';
 import { SITE_NAME } from '../../site.config.mjs';
 const current = Astro.url.pathname;
 const cats = await categories();
+const res = await resources();
+const state = (url: string) => ({
+  'aria-current': current === url ? ('page' as const) : undefined,
+  class: current !== url && current.startsWith(url) ? 'in-section' : undefined,
+});
 ---
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="/"><Logo />{SITE_NAME}</a>
-    <a class="all-rules" href="/pickleball-rules/">All rules</a>
+    <a class="brand" href="/"><Logo /><span>{SITE_NAME}</span></a>
+
+    <!-- Large screens: every topic in one row -->
+    <nav class="topic-nav" aria-label="Rules topics">
+      <ul>
+        {cats.map((c) => <li><a href={c.data.url} {...state(c.data.url)}>{c.data.crumb}</a></li>)}
+      </ul>
+    </nav>
+
+    <a class="all-rules" href={PILLAR_URL} aria-current={current === PILLAR_URL ? 'page' : undefined}>All rules</a>
+
+    <!-- Phones, tablets, small laptops: Menu button + drop-down panel (works without JavaScript) -->
+    <details class="nav-menu">
+      <summary aria-label="Menu">
+        <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="menu-label">Menu</span>
+      </summary>
+      <nav class="menu-panel" aria-label="Rules topics (menu)">
+        <div class="wrap">
+          <a class="menu-all" href={PILLAR_URL} aria-current={current === PILLAR_URL ? 'page' : undefined}>
+            <strong>All pickleball rules</strong><span>The complete guide, start here</span>
+          </a>
+          <p class="menu-head">Rules by topic</p>
+          <ul class="menu-grid">
+            {cats.map((c) => <li><a href={c.data.url} {...state(c.data.url)}>{c.data.crumb}</a></li>)}
+          </ul>
+          {res.length > 0 && (
+            <>
+              <p class="menu-head">Free resources</p>
+              <ul class="menu-grid">
+                {res.map((r) => <li><a href={r.data.url} {...state(r.data.url)}>{r.data.crumb}</a></li>)}
+              </ul>
+            </>
+          )}
+        </div>
+      </nav>
+    </details>
   </div>
-  <nav class="topic-nav wrap" aria-label="Rules topics">
-    <ul>
-      {cats.map((c) => (
-        <li>
-          <a
-            href={c.data.url}
-            aria-current={current === c.data.url ? 'page' : undefined}
-            class={current !== c.data.url && current.startsWith(c.data.url) ? 'in-section' : undefined}
-          >{c.data.crumb}</a>
-        </li>
-      ))}
-    </ul>
-  </nav>
 </header>
+<script is:inline>
+  // Close the menu with Escape or a click outside it (progressive enhancement only).
+  (function () {
+    var m = document.querySelector('.nav-menu'); if (!m) return;
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+    document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+  })();
+</script>
