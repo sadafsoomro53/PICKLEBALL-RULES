@@ -7,10 +7,10 @@
 export const SITE_URL = (process.env.SITE_URL || process.env.URL || 'https://www.example.com').replace(/\/+$/, '');
 
 // STAGING: a temporary copy that must stay out of Google (every page gets noindex).
-// On automatically for *.netlify.app addresses and for Netlify builds without a SITE_URL,
+// On automatically for temporary *.netlify.app and *.hostingersite.com addresses and for Netlify builds without a SITE_URL,
 // or force it with STAGING=1. The Hostinger build (GitHub Actions) is never staging.
 export const STAGING = process.env.STAGING === '1'
-  || /\.netlify\.app$/i.test(new URL(SITE_URL).hostname)
+  || /\.(netlify\.app|hostingersite\.com)$/i.test(new URL(SITE_URL).hostname)
   || (!!process.env.NETLIFY && !process.env.SITE_URL);
 
 export const SITE_NAME = 'Pickleball Rules';
