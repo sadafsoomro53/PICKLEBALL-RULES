@@ -23,6 +23,7 @@ Open `site.config.mjs` and change `SITE_URL` (no trailing slash). Alternatively,
 ## Content
 
 - `src/content/rules/`: the pillar (`pickleball-rules.md`), 8 category pages (level 2) and 9 posts (level 3). The `url` field in each file sets its URL.
+- `original-article/`: the article exactly as delivered (reference only; the site does not read it).
 - `src/content/info/`: About, Contact, Privacy Policy, Terms.
 - Front matter: `title` (H1), `metaTitle`, `metaDescription`, `crumb` (nav and breadcrumb label), `level`, `parent`, `draft`, keywords and dates.
 - Custom heading anchors: `## Heading {#my-anchor}`.
