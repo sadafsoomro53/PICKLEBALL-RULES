@@ -66,7 +66,10 @@ for (const f of files) {
   linkGraph[url] = new Set(internal);
   for (const m of html.matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) {
     const href = m[1];
-    if (/\.(xml|txt|png|svg|ico)$/.test(href)) continue;
+    if (/\.(xml|txt|png|svg|ico|pdf)$/.test(href)) {
+      if (!existsSync(join(DIST, href))) p(`broken file link: ${href}`);
+      continue;
+    }
     if (!href.endsWith('/')) p(`link without trailing slash: ${href}`);
     else if (!pages.has(href)) p(`broken internal link: ${href}`);
   }
