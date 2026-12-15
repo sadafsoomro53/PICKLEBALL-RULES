@@ -15,6 +15,8 @@ export const GET: APIRoute = async () => {
 
 Key facts: games are played to 11, win by 2 (side-out scoring); the serve is underhand and diagonal with one attempt; the two-bounce rule requires the serve and the return to bounce; you may not volley while touching the 7-foot non-volley zone (kitchen) or its line; a ball touching a line is in except a serve on the kitchen line.
 
+Every page is also available as Markdown: request the page URL with "Accept: text/markdown", or open ${abs('/md/')}<page path>index.md (for example ${abs('/md/pickleball-rules/index.md')}).
+
 ## Rules guides
 ${rules.map(line).join('\n')}
 

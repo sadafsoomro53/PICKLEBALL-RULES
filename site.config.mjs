@@ -4,7 +4,7 @@
 // a SITE_URL environment variable in Netlify/Vercel to override it.
 // ---------------------------------------------------------------
 // On Netlify, URL is set automatically to the site's address (e.g. https://name.netlify.app).
-export const SITE_URL = (process.env.SITE_URL || process.env.URL || 'https://www.example.com').replace(/\/+$/, '');
+export const SITE_URL = (process.env.SITE_URL || process.env.URL || 'https://thepickleballrules.org').replace(/\/+$/, '');
 
 // STAGING: a temporary copy that must stay out of Google (every page gets noindex).
 // On automatically for temporary *.netlify.app and *.hostingersite.com addresses and for Netlify builds without a SITE_URL,

@@ -12,6 +12,9 @@ export const GET: APIRoute = () => {
   if (STAGING) return new Response('# Temporary copy of the site: every page is noindex.\nUser-agent: *\nAllow: /\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
   const body = [
     'User-agent: *',
+    // Content Signals (contentsignals.org): how the content may be used.
+    // Matches the crawler rules below, which welcome search and AI crawlers.
+    'Content-Signal: search=yes, ai-input=yes, ai-train=yes',
     'Allow: /',
     'Disallow: /404/',
     '',
