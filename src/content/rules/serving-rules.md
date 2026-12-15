@@ -1,7 +1,7 @@
 ---
 url: /pickleball-rules/serving-rules/
 title: "Pickleball Serving Rules"
-metaTitle: "Pickleball Serving Rules (2026): Legal Serve Explained"
+metaTitle: "Pickleball Serving Rules (2027): Legal Serve Explained"
 metaDescription: "Pickleball serving rules for 2026: legal volley and drop serves, where to stand, serving order, faults and lets."
 crumb: "Serving Rules"
 level: 2

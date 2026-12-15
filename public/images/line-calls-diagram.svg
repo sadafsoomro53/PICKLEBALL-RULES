@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-labelledby="t d">
+<title id="t">Pickleball line calls: in, out and the serve exception</title>
+<desc id="d">Three examples. A ball that touches any part of the line when it bounces is in. A ball that lands fully past the line is out. A serve that lands on the kitchen line is a fault.</desc>
+<rect width="880" height="330" fill="#eef6fd"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle">
+<g fill="#2a6096"><rect x="30" y="70" width="250" height="150" rx="12"/><rect x="315" y="70" width="250" height="150" rx="12"/></g>
+<rect x="600" y="70" width="250" height="150" rx="12" fill="#4a86c0"/>
+<g fill="#fff"><rect x="30" y="140" width="250" height="12"/><rect x="315" y="140" width="250" height="12"/><rect x="600" y="140" width="250" height="12"/></g>
+<g fill="#c8d6e5"><rect x="30" y="152" width="250" height="68"/><rect x="315" y="152" width="250" height="68"/></g>
+<g font-size="13" fill="#112a46" font-weight="600"><text x="155" y="206">outside the court</text><text x="440" y="206">outside the court</text></g>
+<g font-size="13" fill="#fff" font-weight="600"><text x="155" y="98">court</text><text x="440" y="98">court</text><text x="725" y="98">kitchen</text><text x="725" y="200">service court</text></g>
+<g stroke="#112a46" stroke-width="2"><circle cx="155" cy="146" r="14" fill="#e4f53a"/><circle cx="440" cy="176" r="14" fill="#e4f53a"/><circle cx="725" cy="146" r="14" fill="#e4f53a"/></g>
+<g font-size="15" fill="#112a46"><text x="155" y="40" font-weight="700" font-size="18">Touches the line</text><text x="440" y="40" font-weight="700" font-size="18">Lands past the line</text><text x="725" y="40" font-weight="700" font-size="18">Serve on the kitchen line</text></g>
+<g font-weight="800" font-size="24"><text x="155" y="268" fill="#1d7a3a">IN</text><text x="440" y="268" fill="#b3261e">OUT</text><text x="725" y="268" fill="#b3261e">FAULT (short)</text></g>
+<g font-size="14" fill="#2a6096"><text x="155" y="298">Any part of the ball on any line</text><text x="440" y="298">Where it bounces counts, not the air</text><text x="725" y="298">The only line that is not in</text></g>
+</g>
+</svg>

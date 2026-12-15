@@ -20,6 +20,11 @@ A ball that touches any part of a line is in. The only exception is the serve: a
 
 ## Is a ball on the line in? {#is-a-ball-on-the-line-in}
 
+<figure class="diagram">
+<img src="/images/line-calls-diagram.svg" alt="Line calls: a ball touching the line is in, a ball landing past the line is out, and a serve on the kitchen line is a fault" width="880" height="330" loading="lazy" decoding="async">
+<figcaption>Every line is in, except the kitchen line on the serve.</figcaption>
+</figure>
+
 Is the line in or out in pickleball? In. If any part of the ball touches any part of the line when it bounces, the ball is good. The lines belong to the court they surround.
 
 That applies to every line in a rally: baselines, sidelines, the centerline and the kitchen line. A dink that lands on the kitchen line during a rally is in.

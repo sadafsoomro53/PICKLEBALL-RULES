@@ -1,7 +1,7 @@
 ---
 url: /pickleball-rules/doubles-rules/game-formats/
 title: "Pickleball Game Formats and Their Rules"
-metaTitle: "Cutthroat, King of the Court & Other Pickleball Formats: Rules"
+metaTitle: "Cutthroat Pickleball Rules, King of the Court & More"
 metaDescription: "Cutthroat pickleball rules for 3 players, plus king of the court, round robin, ladder and challenge court rules."
 crumb: "Game Formats"
 level: 3

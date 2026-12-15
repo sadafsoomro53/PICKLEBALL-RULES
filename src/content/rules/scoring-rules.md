@@ -44,6 +44,11 @@ The serving team's positions also follow the score. In doubles, the player who s
 
 ## Calling the score: the three numbers {#calling-the-score}
 
+<figure class="diagram">
+<img src="/images/score-call-diagram.svg" alt="The doubles score call 4-2-1: serving team score, receiving team score, server number" width="880" height="360" loading="lazy" decoding="async">
+<figcaption>Serving score, receiving score, server number.</figcaption>
+</figure>
+
 Pickleball scoring rules require the score to be called before every serve. In doubles, the server calls three numbers in this order:
 
 1. **The serving team's score**

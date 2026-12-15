@@ -27,6 +27,11 @@ Before you play, know your court and your gear. Here are the official pickleball
 
 ## Court dimensions {#court-dimensions}
 
+<figure class="diagram">
+<img src="/images/pickleball-court-diagram.svg" alt="Pickleball court diagram: 20 by 44 feet, 7-foot non-volley zone (kitchen) on each side of the net, and left and right service courts 10 feet wide by 15 feet deep" width="880" height="440" loading="lazy" decoding="async">
+<figcaption>The court from above: 20 x 44 ft, with a 7 ft kitchen and two 10 x 15 ft service courts on each side.</figcaption>
+</figure>
+
 A pickleball court is a rectangle 20 feet wide and 44 feet long, the same for singles and doubles. Measurements are taken to the outside edges of the lines, and the lines themselves count as part of the court.
 
 | Area | Size |

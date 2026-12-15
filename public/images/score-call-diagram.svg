@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-labelledby="t d">
+<title id="t">How to call the score in doubles pickleball</title>
+<desc id="d">The doubles score call 4-2-1: the first number is the serving team's score, the second is the receiving team's score, and the third is the server number, 1 or 2.</desc>
+<rect width="880" height="360" fill="#eef6fd"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="440" y="52" font-size="20" font-weight="700" fill="#112a46">The server calls three numbers before every serve</text>
+<g fill="#2a6096"><rect x="110" y="84" width="180" height="140" rx="18"/><rect x="350" y="84" width="180" height="140" rx="18"/></g>
+<rect x="590" y="84" width="180" height="140" rx="18" fill="#112a46"/>
+<g fill="#fff" font-size="92" font-weight="800"><text x="200" y="188">4</text><text x="440" y="188">2</text><text x="680" y="188">1</text></g>
+<g fill="#112a46" font-size="46" font-weight="800"><text x="320" y="170">-</text><text x="560" y="170">-</text></g>
+<g fill="#112a46" font-size="18" font-weight="700"><text x="200" y="262">Serving team's</text><text x="200" y="286">score</text>
+<text x="440" y="262">Receiving team's</text><text x="440" y="286">score</text>
+<text x="680" y="262">Server number</text><text x="680" y="286">(1 or 2)</text></g>
+<text x="440" y="334" font-size="16" fill="#2a6096">"4-2-2" is the same score with the second partner serving.</text>
+</g>
+</svg>

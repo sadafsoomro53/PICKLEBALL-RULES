@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" role="img" aria-labelledby="t d">
+<title id="t">Doubles server 1 and server 2 rotation</title>
+<desc id="d">After a side-out, server 1 serves from the right and switches sides with their partner after each point won. When their team loses a rally, server 2 serves from wherever they are standing and also switches after each point won. When server 2's team loses a rally, it is a side-out and the other team serves.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#112a46"/></marker></defs>
+<rect width="880" height="400" fill="#eef6fd"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle">
+<rect x="30" y="120" width="170" height="120" rx="16" fill="#112a46"/>
+<text x="115" y="170" font-size="20" font-weight="700" fill="#fff">Side-out</text>
+<text x="115" y="196" font-size="14" fill="#b7e2fe">Your team gets</text><text x="115" y="214" font-size="14" fill="#b7e2fe">the serve</text>
+<rect x="250" y="90" width="250" height="180" rx="16" fill="#2a6096"/>
+<text x="375" y="130" font-size="22" font-weight="800" fill="#fff">Server 1</text>
+<g font-size="15" fill="#fff"><text x="375" y="164">Starts from the right</text><text x="375" y="192">Wins a point:</text><text x="375" y="212">switch sides, serve again</text></g>
+<rect x="550" y="90" width="300" height="180" rx="16" fill="#4a86c0"/>
+<text x="700" y="130" font-size="22" font-weight="800" fill="#fff">Server 2</text>
+<g font-size="15" fill="#fff"><text x="700" y="164">Serves from where they stand</text><text x="700" y="192">Wins a point:</text><text x="700" y="212">switch sides, serve again</text></g>
+<g stroke="#112a46" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M200 180H244"/><path d="M500 180H544"/><path d="M700 270V312"/></g>
+<g font-size="14" font-weight="700" fill="#112a46"><text x="525" y="74">Loses</text><text x="525" y="92" font-size="13" font-weight="500">a rally</text>
+<text x="608" y="296" font-size="13" font-weight="500" text-anchor="end">Loses a rally</text></g>
+<rect x="550" y="318" width="300" height="60" rx="14" fill="#112a46"/>
+<text x="700" y="344" font-size="17" font-weight="700" fill="#fff">Side-out</text>
+<text x="700" y="365" font-size="14" fill="#b7e2fe">The other team serves</text>
+<text x="440" y="46" font-size="20" font-weight="700" fill="#112a46">One serving turn in doubles (after the first-serve exception)</text>
+</g>
+</svg>

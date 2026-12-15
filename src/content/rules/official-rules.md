@@ -1,7 +1,7 @@
 ---
 url: /pickleball-rules/official-rules/
 title: "Official Pickleball Rules and Rulebook"
-metaTitle: "Official Pickleball Rules (USA Pickleball) + Free PDF Summary"
+metaTitle: "Official USA Pickleball Rules + Free PDF Summary"
 metaDescription: "Pickleball rules and regulations: the official rulebook, key sections, tournament rules, printable summary."
 crumb: "Official Rules"
 level: 2

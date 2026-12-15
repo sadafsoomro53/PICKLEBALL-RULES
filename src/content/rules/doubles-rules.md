@@ -46,6 +46,11 @@ After that, both teams get two servers every turn. The exception exists to balan
 
 ## Server 1 / server 2 rotation {#server-rotation}
 
+<figure class="diagram">
+<img src="/images/doubles-server-rotation.svg" alt="Doubles serving rotation: after a side-out server 1 serves from the right; after a lost rally server 2 serves; after server 2 loses a rally it is a side-out" width="880" height="400" loading="lazy" decoding="async">
+<figcaption>One serving turn: server 1, then server 2, then side-out.</figcaption>
+</figure>
+
 Here's how the rotation works on every turn after the first, step by step:
 
 1. **Side-out.** Your team wins a rally while receiving, and now it's your serve.

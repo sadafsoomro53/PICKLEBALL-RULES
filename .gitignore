@@ -9,3 +9,6 @@ dist/
 inputs/
 # Raw Lighthouse output (large); summary lives in the README/report
 reports/lighthouse/
+# Source files for the articles (already imported into src/content)
+missing-articles/
+Missing-Articles-Headings.pdf
