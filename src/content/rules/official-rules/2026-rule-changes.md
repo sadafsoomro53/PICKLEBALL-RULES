@@ -89,7 +89,7 @@ The adaptive standing section (25.B) covers players with a permanent disability 
 
 ## What it means for rec players {#what-it-means-for-rec-players}
 
-Pickleball rules 2026 changed less at open play than the headlines suggest. Here's what I tell my students to actually change:
+Pickleball rules 2026 changed less at open play than the headlines suggest. Here's what to actually change:
 
 1. **Call outs right away.** Hesitating and then calling "out" after you've hit the ball no longer counts.
 2. **Disagree with your partner? It's in.** No arguing, no replay.

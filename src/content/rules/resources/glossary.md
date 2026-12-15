@@ -19,7 +19,7 @@ sources:
     url: "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf"
 ---
 
-Every sport has its own language, and pickleball has a fun one. On your first day at open play you'll hear players shout "kitchen!", talk about "dinking" and celebrate an "Erne." Here is every term I teach new students, grouped so you can learn them in the order you'll need them. For how each rule works in a game, head back to the [complete pickleball rules guide](/pickleball-rules/).
+Every sport has its own language, and pickleball has a fun one. On your first day at open play you'll hear players shout "kitchen!", talk about "dinking" and celebrate an "Erne." Here is every term new players need, grouped so you can learn them in the order you'll need them. For how each rule works in a game, head back to the [complete pickleball rules guide](/pickleball-rules/).
 
 ## Court terms
 

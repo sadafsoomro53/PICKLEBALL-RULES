@@ -14,7 +14,7 @@ mainKeyword: "cutthroat pickleball rules"
 supportingKeywords: ["pickleball cutthroat rules", "3 person pickleball rules", "king of the court pickleball rules", "pickleball challenge court rules", "pickleball ladder rules", "pickleball team substitution rules", "pickleball duos rules", "pickleball round robin rules"]
 ---
 
-Odd number of players or crowded courts? These formats keep everyone playing. Below are the cutthroat pickleball rules and the rules for the other formats I run most at clinics and open play, so you can set up a fair game with any group size. This lesson belongs to my pickleball doubles rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
+Odd number of players or crowded courts? These formats keep everyone playing. Below are the cutthroat pickleball rules and the rules for the other formats most common at open play, so you can set up a fair game with any group size. This lesson belongs to my pickleball doubles rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
 
 | Format | Players | How it works in one line |
 |---|---|---|
@@ -94,7 +94,7 @@ Challenge courts are usually for stronger players who want competitive games. If
 
 ## Which format should you choose? {#which-format}
 
-After years of running clinics and socials, this is how I pick:
+Here's a simple way to pick:
 
 | Your situation | Best format |
 |---|---|
@@ -105,7 +105,7 @@ After years of running clinics and socials, this is how I pick:
 | Weekly competitive play over a season | Ladder league |
 | Two fixed partners who want structure | Duos (fixed-partner) round robin |
 
-Whatever you choose, post the rules where everyone can see them, on a whiteboard or a group chat. Most open-play arguments I've seen start with two players remembering different versions of the same format.
+Whatever you choose, post the rules where everyone can see them, on a whiteboard or a group chat. Many open-play arguments start with two players remembering different versions of the same format.
 
 ## Frequently asked questions {#faq}
 

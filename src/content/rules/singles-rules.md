@@ -14,7 +14,7 @@ mainKeyword: "pickleball rules singles"
 supportingKeywords: ["pickleball singles rules", "singles pickleball rules", "singles pickleball", "rules of pickleball singles", "single pickleball rules", "1v1 pickleball rules", "pickleball 1v1 rules", "pickleball rules for singles"]
 ---
 
-Singles is a different animal: more court to cover, one server and a two-number score. These are the pickleball rules singles players need, the ones that change when it's just you against one opponent, taught the way I coach them on court. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
+Singles is a different animal: more court to cover, one server and a two-number score. These are the pickleball rules singles players need, the ones that change when it's just you against one opponent, explained in plain English. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
 
 | Rule | Singles | Doubles |
 |---|---|---|
@@ -73,7 +73,7 @@ That's why singles strategy turns the doubles game upside down. In doubles, the 
 
 ## Skinny singles rules {#skinny-singles}
 
-Skinny singles is a two-player game played on half the court. It's the format I use most in lessons, because it builds doubles skills like dinking, placement and footwork without the full-width running.
+Skinny singles is a two-player game played on half the court. It's a great practice format, because it builds doubles skills like dinking, placement and footwork without the full-width running.
 
 Pickleball rules for singles in the skinny version:
 
@@ -87,7 +87,7 @@ Some groups switch halves every few points, so players practice both forehand an
 
 ## Singles strategy basics {#singles-strategy}
 
-These are the five singles habits I teach first:
+These are the five singles habits to learn first:
 
 - **Serve deep.** A deep serve keeps your opponent back and buys you time for the third shot.
 - **Return deep and come in.** The receiver has the advantage: hit a deep return, then move toward the kitchen line.

@@ -14,7 +14,7 @@ mainKeyword: "pickleball rules and scoring"
 supportingKeywords: ["pickleball scoring rules", "scoring in pickleball", "pickle ball scoring", "what do you play to in pickleball", "pickleball scoring singles", "pickleball score rules", "what score do you play to in pickleball", "pickleball scoring rules explained"]
 ---
 
-If scoring has ever made your head spin, you're in good company. Pickleball rules and scoring trip up more beginners than any other part of the game, so I'll walk you through it the way I do on court: the rules first, then a full game called out loud, point by point. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
+If scoring has ever made your head spin, you're in good company. Pickleball rules and scoring trip up more beginners than any other part of the game, so this lesson goes step by step: the rules first, then a full game called out loud, point by point. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
 
 Here's the short answer: in traditional side-out scoring, only the serving side scores, games go to 11 and you must win by 2. Doubles players call three numbers (server score, receiver score, server number), and singles players call two.
 
@@ -118,7 +118,7 @@ Skip ahead to the end. At "10-9-1," Team A wins the rally and the game, 11-9. If
 
 ## How to keep track of the score {#keep-track-of-the-score}
 
-Whether you spell it pickleball or pickle ball scoring, the hard part is the same: remembering three numbers through a long rally. These are the habits I teach so students never lose count:
+Whether you spell it pickleball or pickle ball scoring, the hard part is the same: remembering three numbers through a long rally. These habits help you never lose count:
 
 1. **Say the score out loud every time,** loud enough for all four players to hear.
 2. **Remember your starting side.** If you served first in the game, you're on the right when your team's score is even.

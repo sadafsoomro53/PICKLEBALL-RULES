@@ -19,7 +19,7 @@ sources:
     url: "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf"
 ---
 
-Here's something I tell every new class: the rulebook gets you into the game, but etiquette gets you invited back. Most open-play groups run on a handful of unwritten rules, and a few of them (line calls, stray balls) are backed by the official rules too. Learn these and you'll fit in at any court in the country. For the rules of play themselves, see my [complete pickleball rules guide](/pickleball-rules/).
+Here's something every new player should know: the rulebook gets you into the game, but etiquette gets you invited back. Most open-play groups run on a handful of unwritten rules, and a few of them (line calls, stray balls) are backed by the official rules too. Learn these and you'll fit in at any court in the country. For the rules of play themselves, see my [complete pickleball rules guide](/pickleball-rules/).
 
 ## Before the game
 
@@ -48,7 +48,7 @@ Here's something I tell every new class: the rulebook gets you into the game, bu
 
 Open play mixes beginners and experienced players. Stronger players: be generous, keep the ball in play and avoid hitting hard at a newer player's body at close range. Newer players: don't apologize after every miss. Everyone started where you are.
 
-## Safety habits I teach every student
+## Safety habits every player should know
 
 - **Wear court shoes.** Running shoes have soft, high soles that roll easily on lateral movement. Non-marking court shoes give you grip and ankle support.
 - **Protect your eyes.** At the kitchen line, balls arrive fast and close, so I recommend protective eyewear for every player.

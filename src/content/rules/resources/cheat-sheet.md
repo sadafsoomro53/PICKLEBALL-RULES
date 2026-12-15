@@ -22,7 +22,7 @@ sources:
     url: "https://rules.usapickleball.org/"
 ---
 
-I hand this sheet to every new class. Print it, keep it in your bag and pull it out when a question comes up at open play. Each rule is explained in full in my [complete pickleball rules guide](/pickleball-rules/).
+Keep this sheet handy for your first games. Print it, keep it in your bag and pull it out when a question comes up at open play. Each rule is explained in full in my [complete pickleball rules guide](/pickleball-rules/).
 
 ## The essentials
 

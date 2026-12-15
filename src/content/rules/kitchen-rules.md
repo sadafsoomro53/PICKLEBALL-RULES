@@ -14,7 +14,7 @@ mainKeyword: "pickleball kitchen rules"
 supportingKeywords: ["kitchen rules pickleball", "pickleball rules kitchen", "kitchen pickleball rules", "kitchen rules in pickleball", "pickleball rules about the kitchen", "kitchen rules for pickleball", "what are the kitchen rules in pickleball", "pickleball kitchen rules momentum"]
 ---
 
-The kitchen is the rule that makes pickleball pickleball. Master it and your net game transforms, so this lesson covers the pickleball kitchen rules exactly as the 2026 USA Pickleball rulebook states them: what you can and can't do in the non-volley zone, with the examples I use on court. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
+The kitchen is the rule that makes pickleball pickleball. Master it and your net game transforms, so this lesson covers the pickleball kitchen rules exactly as the 2026 USA Pickleball rulebook states them: what you can and can't do in the non-volley zone, with real rally examples. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
 
 In one sentence: you may stand in the kitchen and hit bounced balls there any time, but you may never volley while touching the kitchen or its line, and you can't let your momentum carry you in after a volley.
 
@@ -35,7 +35,7 @@ The zone also extends upward in an imaginary way. You can reach over the kitchen
 <figcaption>Both feet behind the line: legal. Toe on the line: fault.</figcaption>
 </figure>
 
-What are the kitchen rules in pickleball? These six cover almost every situation I see at open play:
+What are the kitchen rules in pickleball? These six cover almost every situation at open play:
 
 | # | Rule | Example |
 |---|---|---|
@@ -66,7 +66,7 @@ The pickleball kitchen rules momentum clause catches more experienced players th
 
 The fault includes anything connected to you: your feet, your hand touching the ground, your paddle, and anything that falls off you, like a hat or sunglasses. The act of volleying isn't over until you've regained your balance and control.
 
-Here's the drill I use: volley a fast ball near the line, then freeze. If you can hold still for a second without stepping forward, your balance is right. If you wobble, take a smaller step into your volleys.
+Here's a simple drill: volley a fast ball near the line, then freeze. If you can hold still for a second without stepping forward, your balance is right. If you wobble, take a smaller step into your volleys.
 
 ## The kitchen line {#the-kitchen-line}
 
@@ -76,7 +76,7 @@ The kitchen line belongs to the kitchen. That has three practical effects:
 - A ball that lands on the kitchen line during a rally is in, because it landed in the court.
 - A serve that lands on the kitchen line is short and a fault, because the serve must clear the whole kitchen.
 
-So the line is "in" for rally shots and "out" for the serve. My students remember it as: the kitchen line is a kitchen fault for your feet and a fault for the serve.
+So the line is "in" for rally shots and "out" for the serve. An easy way to remember it: the kitchen line is a kitchen fault for your feet and a fault for the serve.
 
 ## Volley, smash & hitting rules {#volley-smash-and-hitting-rules}
 
@@ -112,7 +112,7 @@ Adaptive standing players follow the same idea: an assistive device such as a cr
 
 ## Kitchen scenarios: fault or legal? {#kitchen-scenarios}
 
-This is the quiz I run at the end of every kitchen lesson. Cover the right column and test yourself:
+Test yourself with this quick quiz. Cover the right column and test yourself:
 
 | Scenario | Ruling |
 |---|---|
@@ -129,7 +129,7 @@ If you got all eight right, you know the pickleball rules about the kitchen bett
 
 ## Kitchen footwork drill {#kitchen-footwork-drill}
 
-Rules are easier to follow when your feet do the work automatically. I give students this five-minute drill:
+Rules are easier to follow when your feet do the work automatically. Try this five-minute drill:
 
 1. Stand with both toes a few inches behind the kitchen line.
 2. Your partner feeds soft volleys to your forehand, then your backhand, 10 each.
@@ -141,7 +141,7 @@ After a week, you'll notice you stop thinking about the line at all, which is ex
 
 ## Common kitchen faults {#common-kitchen-faults}
 
-These are the pickleball rules kitchen violations I call most often in clinics:
+These are the pickleball rules kitchen violations that come up most often:
 
 1. **Toes on the line during a volley.** The line is part of the kitchen.
 2. **Falling forward after a volley.** Momentum still counts after the ball is dead.

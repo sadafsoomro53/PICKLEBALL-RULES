@@ -21,7 +21,7 @@ sources:
   - name: "Sports & Fitness Industry Association (SFIA) participation reports"
     url: "https://www.sfia.org/"
 ---
-Welcome to class! I have taught hundreds of new players, and I can promise you this: pickleball rules look tricky on paper, but they click within one or two games once you know the handful that matter. This guide gives you every rule of play, explained the way I teach it on court, and updated for the 2026 USA Pickleball rulebook.
+Welcome! Pickleball rules look tricky on paper, but they click quickly once you know the handful that matter. This guide gives you every rule of play, explained in plain English, and updated for the 2026 USA Pickleball rulebook.
 
 | Rule | What it means on court |
 |---|---|
@@ -42,7 +42,7 @@ According to the SFIA 2026 Pickleball Single Sport Report, 24.3 million American
 
 ## The court, net and equipment {#court-and-equipment}
 
-Singles and doubles use the same court, which is the size of a doubles badminton court. Here are the numbers I want every student to memorize:
+Singles and doubles use the same court, which is the size of a doubles badminton court. Here are the numbers worth memorizing:
 
 | Court feature | Official size |
 |---|---|
@@ -127,7 +127,7 @@ There's a lot more to a great serve. Study the complete [pickleball serving rule
 
 ## The two-bounce rule {#two-bounce-rule}
 
-I call this the patience rule, and it is the one my students forget most. The ball must bounce once on each side before anyone may volley:
+Think of it as the patience rule; it is one of the most commonly forgotten. The ball must bounce once on each side before anyone may volley:
 
 1. The server serves, and the receiving team must let it bounce.
 2. The receiver returns, and the serving team must let the return bounce.
@@ -140,7 +140,7 @@ I call this the patience rule, and it is the one my students forget most. The ba
 
 This is why serving teams usually stay back at the baseline for their third shot. It also explains why the receiving team often rushes to the kitchen line right after the return.
 
-Want drills and the common mistakes I see? Read my full lesson on the [two-bounce rule](/pickleball-rules/kitchen-rules/two-bounce-rule/).
+Want drills and the most common mistakes? Read my full lesson on the [two-bounce rule](/pickleball-rules/kitchen-rules/two-bounce-rule/).
 
 ## The kitchen: non-volley zone rules {#kitchen-rules}
 
@@ -212,7 +212,7 @@ The server has 10 seconds to serve after the score is called, or it's a fault. I
 
 ## Advanced situations: ATP, the net post and the extra ball {#advanced-rules}
 
-These are the situations I save for my more experienced students, but you should recognize them:
+These situations come up more at advanced levels, but you should recognize them:
 
 - **Around the post (ATP):** you may hit the ball around the outside of the net post rather than over the net, and it doesn't need to go above net height.
 - **Net post winner (2026):** a ball that crosses the net, bounces in your opponent's court and then hits the net post is a winning shot for you.
@@ -256,7 +256,7 @@ Tournaments follow the official rulebook strictly, with referees calling serve l
 
 ## Quick summary: the 10 rules you'll actually use {#quick-rules-summary}
 
-This is the first-timer's sequence I give every new class. Here are all pickleball rules simplified into one list you can take to your next session:
+Here is a simple sequence for first-timers. Here are all pickleball rules simplified into one list you can take to your next session:
 
 1. Serve underhand and diagonally, with one attempt per point.
 2. Keep at least one foot behind the baseline at contact.

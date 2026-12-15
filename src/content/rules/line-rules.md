@@ -29,7 +29,7 @@ Is the line in or out in pickleball? In. If any part of the ball touches any par
 
 That applies to every line in a rally: baselines, sidelines, the centerline and the kitchen line. A dink that lands on the kitchen line during a rally is in.
 
-What counts is where the ball touches the ground, not where it is in the air. A ball that is over the line in the air but lands just past it is out. I tell students to watch the spot where the ball compresses on the court, not its shadow or its arc.
+What counts is where the ball touches the ground, not where it is in the air. A ball that is over the line in the air but lands just past it is out. Watch the spot where the ball compresses on the court, not its shadow or its arc.
 
 ## The serve exception (kitchen line) {#serve-exception}
 
@@ -65,7 +65,7 @@ All lines should be 2 inches wide and the same color, clearly contrasting with t
 
 In rec play, the team on the side where the ball lands calls the lines on that side. Pickleball line rules give you no power to call balls on your opponent's side, but you may ask their opinion, and if they clearly saw it out, their call stands.
 
-These are the rules I teach every new group:
+These are the basic rules every group should follow:
 
 1. **Call only what you clearly see.** If you aren't sure, the ball is in.
 2. **Partners who disagree play it as in.** The 2026 rulebook calls this a "conflict," and the team's call is in.
@@ -88,7 +88,7 @@ Pickleball line rules also say that "out" called by a player while the ball is i
 
 ## Line-call etiquette and disputes {#line-call-etiquette}
 
-The rules tell you who calls the line; etiquette tells you how to do it without starting a fight. These are the habits I see in the friendliest groups:
+The rules tell you who calls the line; etiquette tells you how to do it without starting a fight. These habits keep groups friendly:
 
 - **Call quickly and stick with it.** A hesitant or changed call causes more arguments than a wrong one.
 - **Give the benefit of the doubt.** If you're 90% sure it was out, it was in.

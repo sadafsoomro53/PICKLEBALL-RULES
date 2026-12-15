@@ -14,7 +14,7 @@ mainKeyword: "how to serve in pickleball"
 supportingKeywords: ["how to serve pickleball", "how do you serve in pickleball", "pickleball serve for beginners", "pickleball serve technique", "how to serve in pickleball for beginners", "pickleball serving techniques", "proper pickleball serve", "how to serve a pickleball"]
 ---
 
-Knowing the rules is half the job. Now let's build a serve you can trust under pressure, because learning how to serve in pickleball is mostly about repeating one simple motion. We'll cover grip, stance, swing and where to aim, with the drills I use with my own students. This lesson belongs to my pickleball serving rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
+Knowing the rules is half the job. Now let's build a serve you can trust under pressure, because learning how to serve in pickleball is mostly about repeating one simple motion. We'll cover grip, stance, swing and where to aim, with drills you can practice. This lesson belongs to my pickleball serving rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
 
 1. Hold the paddle with a relaxed continental grip, pressure around 4 out of 10.
 2. Stand behind the baseline, sideways to the net, front foot pointing at your target.
@@ -36,15 +36,15 @@ If any of that is new, read the full [legal serve rules](/pickleball-rules/servi
 
 ## Grip & stance {#grip-and-stance}
 
-Most coaches, including me, start beginners on the continental grip: hold the paddle as if you're shaking hands with it, with the edge pointing at the net. It's the same grip you'll use for volleys and dinks, so you never have to switch. Some players prefer an eastern forehand grip for the serve because it squares the face and adds a little power; either is fine.
+Most coaches start beginners on the continental grip: hold the paddle as if you're shaking hands with it, with the edge pointing at the net. It's the same grip you'll use for volleys and dinks, so you never have to switch. Some players prefer an eastern forehand grip for the serve because it squares the face and adds a little power; either is fine.
 
-Keep your grip pressure light. A tight grip shortens the swing and kills feel, so I ask students to rate it around 4 out of 10.
+Keep your grip pressure light. A tight grip shortens the swing and kills feel, so aim for around 4 out of 10.
 
 For stance, stand sideways like a pitcher, with your non-paddle shoulder toward the target. Feet are about shoulder-width apart, weight on the back foot, and your front toes a few inches behind the baseline. Point that front foot at the spot you want the ball to land.
 
 ## How to serve in pickleball: the swing, step by step {#the-swing}
 
-The pickleball serve technique I teach is a pendulum: your arm swings from the shoulder, with very little wrist. Here's how to serve a pickleball with that motion:
+A reliable pickleball serve technique is a pendulum: your arm swings from the shoulder, with very little wrist. Here's how to serve a pickleball with that motion:
 
 1. **Set up.** Paddle back and low, about knee height, with the face slightly open.
 2. **Present the ball.** Hold it out in front of your lead hip, around thigh height, or drop it for a drop serve.
@@ -53,15 +53,15 @@ The pickleball serve technique I teach is a pendulum: your arm swings from the s
 5. **Follow through.** Finish with the paddle pointing at your target, around shoulder height.
 6. **Recover.** Step back behind the baseline and get ready for the return, because the two-bounce rule means you'll be playing it off the bounce.
 
-Keep your eyes on the ball until after contact. Most mishits I see come from looking up early to watch where the serve goes.
+Keep your eyes on the ball until after contact. Many mishits come from looking up early to watch where the serve goes.
 
-How to serve in pickleball consistently comes down to a routine. Before every serve, I have students do the same three things: call the score, bounce the ball once, take one breath. It takes about four seconds and keeps you well inside the 10-second limit.
+How to serve in pickleball consistently comes down to a routine. Before every serve, do the same three things: call the score, bounce the ball once, take one breath. It takes about four seconds and keeps you well inside the 10-second limit.
 
 ## Drop serve technique {#drop-serve-technique}
 
 How do you serve in pickleball if the volley serve keeps getting called? Switch to the drop serve. You drop the ball from any height, let it bounce once, then hit it.
 
-The rules allow any swing after the bounce, so the waist and wrist limits don't apply. I still teach the same low-to-high pendulum, because it gives you the most control.
+The rules allow any swing after the bounce, so the waist and wrist limits don't apply. The same low-to-high pendulum still works best, because it gives you the most control.
 
 Three tips for a clean drop serve:
 
@@ -69,7 +69,7 @@ Three tips for a clean drop serve:
 - Let it go straight down. Don't toss it up, throw it down or flick it with your fingers, which is illegal hand spin.
 - Wait for the ball to rise to about knee or thigh height after the bounce, then swing through it.
 
-The drop serve is the best pickleball serve for beginners in my clinics. It removes the timing pressure of hitting a falling ball out of the air.
+The drop serve is often the best pickleball serve for beginners. It removes the timing pressure of hitting a falling ball out of the air.
 
 ## Where to aim {#where-to-aim}
 
@@ -80,7 +80,7 @@ The drop serve is the best pickleball serve for beginners in my clinics. It remo
 
 Depth matters more than speed. A deep serve keeps the receiver at the baseline and gives you more time on your third shot.
 
-I give students three targets, in this order of priority:
+Use three targets, in this order of priority:
 
 | Target | Why it works |
 |---|---|
@@ -92,7 +92,7 @@ Aim about 3 feet inside the baseline and sideline, not on them. That margin lets
 
 ## Power, spin and soft serves {#power-spin-and-soft-serves}
 
-Once your basic serve lands 9 out of 10 times, you can add variety. These are the pickleball serving techniques I introduce in a student's second month:
+Once your basic serve lands 9 out of 10 times, you can add variety. These are the pickleball serving techniques to add once your basic serve is consistent:
 
 | Serve | How to hit it | When to use it |
 |---|---|---|
@@ -105,7 +105,7 @@ All of these spins must come from the paddle, never from your fingers. Keep abou
 
 ## Common serving mistakes {#common-serving-mistakes}
 
-These are the faults and bad habits I fix most often when teaching how to serve in pickleball:
+These are the most common faults and bad habits when learning how to serve in pickleball:
 
 - **Contact too high.** Hitting at hip level risks a fault under the 2026 "clearly below the waist" standard.
 - **Wristy swing.** Flicking the wrist raises the paddle head above the wrist and kills consistency.
@@ -116,7 +116,7 @@ These are the faults and bad habits I fix most often when teaching how to serve 
 
 ## Practice drills {#practice-drills}
 
-These are the drills I give students for home practice. All you need is a court, a bucket of balls and 20 minutes:
+These drills work well for home practice. All you need is a court, a bucket of balls and 20 minutes:
 
 1. **Ten in a row.** Serve until you land 10 in a row in the service court. Miss one and restart the count.
 2. **Target cones.** Put a towel or cone in the deep middle, then on the backhand side. Score 1 point for landing within 3 feet.
@@ -124,7 +124,7 @@ These are the drills I give students for home practice. All you need is a court,
 4. **Drop serve only.** Hit 30 drop serves from the same drop height to groove the bounce.
 5. **Pressure serves.** End every session with "game point" serves: one serve, and if you miss you start the drill over.
 
-Track your numbers each week. Students who measure their serve improve far faster than those who just hit balls.
+Track your numbers each week. Measuring your serve shows you exactly what to fix, which beats just hitting balls.
 
 ## Frequently asked questions {#faq}
 

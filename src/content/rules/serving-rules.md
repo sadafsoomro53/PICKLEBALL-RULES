@@ -14,7 +14,7 @@ mainKeyword: "pickleball serving rules"
 supportingKeywords: ["pickleball serve rules", "serving in pickleball", "pickleball serve", "pickleball serving rules doubles", "serving rules in pickleball", "pickleball serving", "pickleball rules serving", "legal pickleball serve"]
 ---
 
-Every point starts with the serve, so this is where I spend the first lesson with every new student. Here are the pickleball serving rules exactly as the 2026 USA Pickleball rulebook states them: what makes a serve legal, where you stand and how serving order works in singles and doubles. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
+Every point starts with the serve, so it's the best place to start. Here are the pickleball serving rules exactly as the 2026 USA Pickleball rulebook states them: what makes a serve legal, where you stand and how serving order works in singles and doubles. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
 
 In short, a legal pickleball serve is hit underhand (or dropped and hit off the bounce), from behind the baseline, diagonally into the opposite service court beyond the kitchen, and you get one attempt per point.
 
@@ -25,7 +25,7 @@ In short, a legal pickleball serve is hit underhand (or dropped and hit off the 
 <figcaption>A legal serve: crosscourt and past the kitchen.</figcaption>
 </figure>
 
-When I check a student's serve, I run through these six points. Break any one of them and the serve is a fault:
+To check a serve, run through these six points. Break any one of them and the serve is a fault:
 
 | # | Rule | What it means |
 |---|---|---|
@@ -53,7 +53,7 @@ The rulebook allows two kinds of serve, and you may choose either one on any poi
 | Where it may bounce first | Not applicable | Anywhere on the playing surface |
 | Best for | Players with a consistent swing | Beginners and players who struggle with the waist rule |
 
-The drop serve became a provisional rule in 2021 and a permanent one in 2022. It is my go-to for brand-new players because there's nothing for a referee to question about your motion. My page on [drop serve rules](/pickleball-rules/serving-rules/drop-serve/) covers how to hit it.
+The drop serve became a provisional rule in 2021 and a permanent one in 2022. It is a great choice for brand-new players because there's nothing for a referee to question about your motion. My page on [drop serve rules](/pickleball-rules/serving-rules/drop-serve/) covers how to hit it.
 
 You can mix both serves in the same game, and you don't have to tell anyone which one you're about to hit. Plenty of advanced players use the drop serve only when they're nervous, at game point or after a couple of faults, because it removes the motion rules from the equation.
 
@@ -67,7 +67,7 @@ Your serving position is the area behind the baseline, between the imaginary ext
 - Neither foot may touch the baseline or the court in front of it.
 - Neither foot may be outside the imaginary sideline or centerline extension.
 
-You may stand as far back as you like. Many of my students take a half step back from the line, so they don't creep onto it as they swing.
+You may stand as far back as you like. Many players take a half step back from the line, so they don't creep onto it as they swing.
 
 The serve goes diagonally to the opposite service court: right court to right court (crosscourt), left to left. The ball must land in that court on the first bounce. The baseline, sideline and centerline are all in, but a serve that touches the kitchen line is short and a fault.
 
@@ -77,7 +77,7 @@ Once the score is called, the server has 10 seconds to serve. In officiated play
 
 ## Serving order {#serving-order}
 
-Serving order is where new players get lost, so I teach it with a three-number call that tells you everything. Pickleball serving rules work differently in doubles and singles.
+Serving order is where new players get lost, but the three-number score call tells you everything. Pickleball serving rules work differently in doubles and singles.
 
 ### Doubles (server 1 / server 2) {#doubles-serving-order}
 
@@ -106,7 +106,7 @@ There is no server 2 in singles. One lost rally on your serve is a side-out.
 
 In rec play, if you notice before the serve that the wrong player is about to serve or someone is on the wrong side, just say so and fix positions; nobody is penalized. Once the serve is hit and the rally is played, the result usually stands in casual games.
 
-In officiated matches the referee checks positions before calling the score and corrects any error. If the wrong server or wrong receiver is caught after the serve, it's a fault against the team that made the error. This is why I make students say the three numbers out loud: the call itself tells everyone who should be serving and from which side.
+In officiated matches the referee checks positions before calling the score and corrects any error. If the wrong server or wrong receiver is caught after the serve, it's a fault against the team that made the error. This is why it helps to say the three numbers out loud: the call itself tells everyone who should be serving and from which side.
 
 ## Serving in rally scoring {#serving-in-rally-scoring}
 
@@ -147,7 +147,7 @@ The 2026 rulebook renumbered the serving rules to Section 7 and tightened two of
 
 Pickleball serving rules for recreational play didn't change in practice. If your serve was clearly legal in 2025, it's legal now. Borderline servers should switch to the drop serve, which has no arc, waist or wrist rule. See all [2026 rule changes](/pickleball-rules/official-rules/2026-rule-changes/) for the full list.
 
-## Serving mistakes I see most {#serving-mistakes}
+## Most common serving mistakes {#serving-mistakes}
 
 These are not separate rules, just the habits that lead to the faults above. Fix them and your serve becomes the most reliable shot you own:
 
@@ -157,7 +157,7 @@ These are not separate rules, just the habits that lead to the faults above. Fix
 - **Aiming at the kitchen line.** A short serve gives the receiver an easy return, and touching the line is a fault. Aim for the back third of the service court.
 - **Rushing after a fault.** Take a breath, call the score, then serve. You have 10 seconds, so use them.
 
-When a student brings me a serve that keeps failing, we fix the contact point first. Almost every illegal serve I see starts with the ball being struck too high.
+If your serve keeps failing, fix the contact point first. Many illegal serves start with the ball being struck too high.
 
 ## Frequently asked questions {#faq}
 

@@ -38,7 +38,7 @@ Pro tours are the main exception. PPA Tour and Major League Pickleball events ar
 
 The 2026 edition renumbered the whole book, so older rule numbers you see online may not match. The book now runs from general rules of play, through serving, line calls and faults, to tournament management, officiating and a new section on adaptive play.
 
-Here are the parts of the pickleball rulebook I send students to most, with 2026 numbering:
+Here are the parts of the pickleball rulebook worth reading first, with 2026 numbering:
 
 | Section (2026) | What it covers |
 |---|---|
@@ -58,7 +58,7 @@ Each January, USA Pickleball also publishes a change document listing every edit
 
 ## How to read the rulebook in 20 minutes {#read-the-rulebook}
 
-You don't need to read 70 pages cover to cover. This is the reading plan I give students before their first league or tournament:
+You don't need to read 70 pages cover to cover. Here is a reading plan before your first league or tournament:
 
 1. **Read the definitions first.** Terms like "volley," "dead ball" and "non-volley zone" are defined precisely, and most disputes come down to one of them.
 2. **Read the serve and line-call sections.** They cover most of the calls you'll make yourself.
@@ -70,7 +70,7 @@ Pickleball rules and regulations reward this approach because the book is writte
 
 ## Key sections summarized {#key-sections-summarized}
 
-Pickleball rules and regulations in the official book boil down to a handful of ideas. This is how I summarize each key section for students:
+Pickleball rules and regulations in the official book boil down to a handful of ideas. Here is a short summary of each key section:
 
 ### Serve (Section 7)
 
@@ -150,7 +150,7 @@ When in doubt, check the official book, not a forum post. Rules change every Jan
 
 ## Download a printable summary {#printable-summary}
 
-Printable pickleball rules are handy for clinics and court notice boards. Here's the one-page summary I give my students; print this section or save it as a PDF from your browser:
+Printable pickleball rules are handy for clinics and court notice boards. Here's a one-page summary; print this section or save it as a PDF from your browser:
 
 1. Serve underhand, diagonally, past the kitchen; one attempt per point.
 2. Keep one foot behind the baseline when you serve.

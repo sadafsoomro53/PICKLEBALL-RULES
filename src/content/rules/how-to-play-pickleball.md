@@ -14,13 +14,13 @@ mainKeyword: "how to play pickleball"
 supportingKeywords: ["how do you play pickleball", "pickleball how to play", "how is pickleball played", "basics of pickleball", "how to play pickelball", "pickleball for dummies", "pickleball basics", "how many people do you need to play pickleball"]
 ---
 
-Grab a paddle, because today you play your first real game. This is how to play pickleball, taught in the same order I use in every beginner clinic: from "what do I need?" to a full rally and a correct score call. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
+Grab a paddle, because today you play your first real game. This is how to play pickleball, taught step by step: from "what do I need?" to a full rally and a correct score call. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
 
 The short answer: serve underhand and crosscourt, let the serve and the return bounce once each, stay out of the kitchen when you volley, and score only when your side serves. [Jump to the step-by-step walkthrough](#first-game-walkthrough) if you're already standing on the court.
 
 ## What you need {#what-you-need}
 
-The basics of pickleball gear are cheap and simple, which is a big reason the sport grew so fast. According to the SFIA 2026 Pickleball Single Sport Report, 24.3 million Americans played in 2025. Here is the checklist I give new students:
+The basics of pickleball gear are cheap and simple, which is a big reason the sport grew so fast. According to the SFIA 2026 Pickleball Single Sport Report, 24.3 million Americans played in 2025. Here is a checklist for new players:
 
 - **A paddle for each player.** A beginner composite or graphite paddle between 7.5 and 8.4 ounces is easy to control.
 - **Balls.** Outdoor balls have about 40 small holes and play faster; indoor balls have fewer, larger holes and bounce softer.
@@ -61,7 +61,7 @@ The serve is underhand, made with at least one foot behind the baseline, and it 
 2. The serving team lets the return bounce, then hits the third shot.
 3. From the fourth shot on, anyone may volley or play off the bounce.
 
-That third shot is why serving teams stay back. Most of my students learn a soft "third-shot drop" into the kitchen during their first month, because it buys time to move up to the net.
+That third shot is why serving teams stay back. Most players learn a soft "third-shot drop" into the kitchen, because it buys time to move up to the net.
 
 How to play pickleball well, rather than just legally, starts with this pattern. The receiving team has an advantage after the return, because they can walk up to the kitchen line while the serving team is still pinned back. Your job on the serving side is to neutralize that edge with a soft, low third shot.
 
@@ -107,7 +107,7 @@ Before your second game, skim my [full rules list](/pickleball-rules/) so that f
 
 ## Beginner mistakes to avoid {#beginner-mistakes}
 
-These are the errors I correct most in clinics, and none of them needs athletic talent to fix:
+These are the most common beginner errors, and none of them needs athletic talent to fix:
 
 - **Volleying the return of serve.** The return must bounce on your side, every single time.
 - **Toes on the kitchen line.** The line is part of the kitchen, so stay fully behind it before any volley.

@@ -14,7 +14,7 @@ mainKeyword: "pickleball drop serve rules"
 supportingKeywords: ["drop serve pickleball rules", "pickleball bounce serve rules", "bounce serve pickleball", "drop serve rules in pickleball", "can you drop serve in pickleball", "pickleball drop serve rule", "can you bounce the ball on a pickleball serve", "bounce serve pickleball rules"]
 ---
 
-Yes, the drop serve is legal, and it is the serve I teach most beginners first because it is so consistent. Let's go through the pickleball drop serve rules exactly as the 2026 rulebook writes them, and then how to hit one well. This lesson belongs to my pickleball serving rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
+Yes, the drop serve is legal, and it is a great first serve for beginners because it is so consistent. Let's go through the pickleball drop serve rules exactly as the 2026 rulebook writes them, and then how to hit one well. This lesson belongs to my pickleball serving rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
 
 The short version: drop the ball from your hand (no toss, no throw, no hand spin), let it bounce anywhere on the court, and hit it with any stroke, as long as your feet and the ball's landing spot follow the normal serving rules.
 
@@ -28,7 +28,7 @@ One exception to know: some pro tours have restricted the drop serve in their pr
 
 ## The drop serve rules {#the-drop-serve-rules}
 
-Here are the pickleball drop serve rules I go over with every student, in plain English:
+Here are the pickleball drop serve rules in plain English:
 
 1. **Release the ball by dropping it.** You may drop it from any height, but you can't toss it upward, throw it down or bounce it off the court with force.
 2. **Use one hand or the paddle.** You may drop it from your hand or let it roll off the paddle face.
@@ -68,7 +68,7 @@ Which one should you use? If a referee or opponent has ever questioned your voll
 
 ## How to hit a drop serve {#how-to-hit-a-drop-serve}
 
-Pickleball drop serve rules leave you free to swing however you like, but these steps give my students the most consistent results:
+Pickleball drop serve rules leave you free to swing however you like, but these steps give the most consistent results:
 
 1. **Set your stance.** Stand sideways, a half step behind the baseline, front foot pointing at your target.
 2. **Hold the ball out in front.** Extend your non-paddle arm so the ball is in front of your lead hip.

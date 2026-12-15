@@ -16,7 +16,7 @@ supportingKeywords: ["pickleball vs tennis rules", "pickleball rules vs tennis",
 
 Coming over from tennis? Good news: your footwork and hand skills transfer beautifully.
 
-So are pickleball rules the same as tennis? No, and the differences are exactly what trips up my tennis converts in their first week. This lesson belongs to my how to play pickleball series, inside the complete pickleball rules guide.
+So are pickleball rules the same as tennis? No, and the differences are exactly what trips up tennis players in their first week. This lesson belongs to my how to play pickleball series, inside the complete pickleball rules guide.
 
 The three differences that matter most: pickleball serves are underhand with only one attempt, the serve and return must both bounce before anyone volleys, and you can't volley inside the 7-foot kitchen next to the net. [See the full comparison table](#quick-comparison-table) for every rule side by side.
 
@@ -67,7 +67,7 @@ The non-volley zone, or kitchen, is the 7-foot area on each side of the net, and
 
 In pickleball, that habit costs points. The best net position is just behind the kitchen line, and the key shot is the dink, a soft ball that drops into the opponent's kitchen.
 
-The kitchen also changes how points are built. In tennis, serve-and-volley lets a server rush the net right away, but in pickleball the two-bounce rule keeps the serving team back for the third shot. Every rally becomes a race to reach the kitchen line first, which is why I tell tennis players to think "patience" before "power."
+The kitchen also changes how points are built. In tennis, serve-and-volley lets a server rush the net right away, but in pickleball the two-bounce rule keeps the serving team back for the third shot. Every rally becomes a race to reach the kitchen line first, which is why tennis players should think "patience" before "power."
 
 ## Pickleball vs padel rules {#pickleball-vs-padel}
 
@@ -84,7 +84,7 @@ Padel is the other fast-growing racket sport, and players often mix the two up. 
 
 ## Tips for tennis players switching {#tips-for-tennis-players}
 
-These are the adjustments I coach my tennis converts through:
+These are the adjustments tennis players need to make:
 
 1. **Shorten your swing.** The court is small, and big topspin strokes sail long.
 2. **Serve for depth, not aces.** With one serve, a deep and safe ball wins more.

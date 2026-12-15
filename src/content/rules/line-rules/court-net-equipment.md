@@ -14,7 +14,7 @@ mainKeyword: "pickleball court rules"
 supportingKeywords: ["pickleball rules equipment courts", "pickleball paddle rules", "pickleball game rules equipment", "pickleball net rules", "pickleball paddle size rules", "pickleball ball rules", "pickleball court rules sign", "what is the baseline in pickleball"]
 ---
 
-Before you play, know your court and your gear. Here are the official pickleball court rules, net rules and paddle and ball specs from the USA Pickleball rulebook, all in one place, with the notes I give students setting up their first court. This lesson belongs to my pickleball line rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
+Before you play, know your court and your gear. Here are the official pickleball court rules, net rules and paddle and ball specs from the USA Pickleball rulebook, all in one place, with notes for setting up your first court. This lesson belongs to my pickleball line rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
 
 | Item | Official spec |
 |---|---|

@@ -14,7 +14,7 @@ mainKeyword: "is there a let in pickleball"
 supportingKeywords: ["are there lets in pickleball", "what is a let in pickleball", "let serve in pickleball", "pickleball let rules", "is there let in pickleball", "is there a let serve in pickleball", "pickleball let rule", "pickleball fault rules"]
 ---
 
-"Let!" is still the most common wrong call I hear at open play. So is there a let in pickleball? On the serve, no, and in this lesson we'll clear up when a rally is really replayed and walk through every fault you need to recognize. This lesson belongs to my pickleball serving rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
+"Let!" is still one of the most common wrong calls at open play. So is there a let in pickleball? On the serve, no, and in this lesson we'll clear up when a rally is really replayed and walk through every fault you need to recognize. This lesson belongs to my pickleball serving rules series, inside the [complete pickleball rules guide](/pickleball-rules/).
 
 No service lets exist anymore: since 2021, a serve that clips the net and lands in the correct service court is a live ball. Rallies are only replayed for a hinder, such as a stray ball rolling onto your court, or a referee's correction.
 
@@ -88,7 +88,7 @@ In officiated matches, the referee calls service, kitchen and most other faults,
 
 Each player should call their own faults, including kitchen and foot faults. Opponents may point out a fault they clearly saw, but if both teams can't agree, most rec groups replay the rally. Line calls follow their own rules: each team calls the lines on its own side, and a ball that isn't clearly out is in. The full [line call rules](/pickleball-rules/line-rules/) explain who calls what and how to call an out ball under the 2026 timing rule.
 
-Is there a let in pickleball rec play when you're unsure about a fault? Not officially. The fair approach, and the one I teach, is that the player with the best view makes the call, and doubt goes in the opponent's favor.
+Is there a let in pickleball rec play when you're unsure about a fault? Not officially. The fair approach is that the player with the best view makes the call, and doubt goes in the opponent's favor.
 
 ## Frequently asked questions {#faq}
 

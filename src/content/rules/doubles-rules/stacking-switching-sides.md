@@ -44,7 +44,7 @@ Why stack? Most teams do it to keep the stronger forehand in the middle, to keep
 
 ## Pickleball stacking rules in practice: full vs half stack {#how-stacking-works}
 
-The rules allow two common versions. Here's how I teach each one.
+The rules allow two common versions. Here's how each one works.
 
 ### Full stack
 
@@ -56,7 +56,7 @@ In a full stack, your team keeps the same sides on both serve and return.
 
 ### Half stack
 
-In a half stack, your team stacks only on serve or only on return, usually on return. It's simpler, and it's what I teach first because it involves fewer crossovers.
+In a half stack, your team stacks only on serve or only on return, usually on return. It's simpler, and it's a good one to learn first because it involves fewer crossovers.
 
 A typical half stack: when receiving, the non-receiving partner lines up next to the receiver and the two switch after the return. When serving, the team plays normal positions and switches during the rally only if needed.
 
@@ -64,7 +64,7 @@ Whichever version you choose, use a hand signal behind your back before each ser
 
 ### Stacking signals and communication
 
-Stacking only works if both partners know the plan on every point. The calls I teach are short: "switch" when you cross after the serve or return, and "stay" when you don't. A closed fist behind the back can mean stay, and an open hand can mean switch.
+Stacking only works if both partners know the plan on every point. Keep the calls short: "switch" when you cross after the serve or return, and "stay" when you don't. A closed fist behind the back can mean stay, and an open hand can mean switch.
 
 Watch for the middle ball during the crossover. For a second or two, both partners are moving sideways, and a quick shot down the center can catch you. The player crossing behind should call the ball, and the player at the net should let it go if they're still moving.
 

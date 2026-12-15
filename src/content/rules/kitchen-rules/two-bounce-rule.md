@@ -38,7 +38,7 @@ It does not mean the ball can bounce twice on one side. Letting the ball bounce 
 
 ## Step by step: serve, return, third shot {#step-by-step}
 
-Here's how a legal opening plays out, the way I walk students through it on court:
+Here's how a legal opening plays out, step by step:
 
 1. **The serve.** The server hits a legal underhand or drop serve diagonally past the kitchen. My guide to [the serve](/pickleball-rules/serving-rules/) covers what makes it legal.
 2. **First bounce.** The receiver waits for the serve to bounce in their service court, then hits the return.
@@ -59,7 +59,7 @@ It also creates pickleball's signature tactic. Because the receiving team can mo
 
 ## Common mistakes {#common-mistakes}
 
-These are the double bounce rule errors I correct most often in beginner clinics:
+These are the most common double bounce rule errors:
 
 - **Volleying the return.** The serving team's partner moves up early and volleys the return. It must bounce first.
 - **Running in behind the serve.** The server rushes forward and then can't let the return bounce, so they get caught in the middle.
@@ -67,7 +67,7 @@ These are the double bounce rule errors I correct most often in beginner clinics
 - **Thinking it applies all rally.** After the third shot, you're free to volley. Letting every ball bounce wastes your position.
 - **Confusing it with a double bounce on one side.** The ball may never bounce twice on your own side.
 
-What is the double bounce rule in pickleball telling you, strategically? Serve deep, return deep, and use the third shot to get to the net. My students who think about it that way stop committing these faults within a week. For how this rule fits with serving, scoring and faults, see my [complete rules guide](/pickleball-rules/).
+What is the double bounce rule in pickleball telling you, strategically? Serve deep, return deep, and use the third shot to get to the net. Thinking about it that way makes these faults much easier to avoid. For how this rule fits with serving, scoring and faults, see my [complete rules guide](/pickleball-rules/).
 
 ## Adaptive two-bounce allowance (2026) {#adaptive-two-bounce-allowance}
 

@@ -14,7 +14,7 @@ mainKeyword: "pickleball rules doubles"
 supportingKeywords: ["pickleball doubles rules", "rules of pickleball doubles", "doubles pickleball rules", "doubles pickleball", "pickleball doubles", "rules for pickleball doubles", "how to play pickleball doubles", "pickleball rules for doubles"]
 ---
 
-Doubles is the heart of pickleball, and it's what you'll play at nearly every rec session. These are the pickleball rules doubles teams need most, from serving order and the three-number score to how partners share the court, explained the way I teach them on court. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
+Doubles is the heart of pickleball, and it's what you'll play at nearly every rec session. These are the pickleball rules doubles teams need most, from serving order and the three-number score to how partners share the court, explained in plain English. It's part of my [complete guide to pickleball rules](/pickleball-rules/).
 
 | Doubles rule | What it means |
 |---|---|
@@ -105,13 +105,13 @@ Partner contact matters too. If your partner grabs you to stop you from falling 
 
 Pickleball rules doubles players rely on here are simple, but the timing is fast. Practice stepping back out of the kitchen after every dink, and you'll never be caught inside when a volley comes.
 
-Communication is the doubles skill I spend the most time on. Use short calls: "mine," "yours," "bounce it," "switch" and "out." Agree before the match who takes balls down the middle; most teams give it to the player with the forehand there.
+Communication is one of the most important doubles skills. Use short calls: "mine," "yours," "bounce it," "switch" and "out." Agree before the match who takes balls down the middle; most teams give it to the player with the forehand there.
 
 ## Mixed doubles {#mixed-doubles}
 
 Mixed doubles pairs one man and one woman on each team. The rules are exactly the same as in any other doubles game. Only tournament divisions and ratings treat it as a separate event.
 
-Strategy is where mixed doubles differs. Teams often stack so the stronger player covers more of the middle, and opponents often target one player. My advice to students: play the pattern, not the person. Dink cross-court, keep the ball low, and trust your partner's hands.
+Strategy is where mixed doubles differs. Teams often stack so the stronger player covers more of the middle, and opponents often target one player. The simple advice: play the pattern, not the person. Dink cross-court, keep the ball low, and trust your partner's hands.
 
 Pickleball rules doubles events follow at mixed, men's and women's levels are identical, from the score call to the kitchen. Rated events use systems like DUPR, which give each player a separate mixed doubles rating. If you're entering a tournament, check which rating it uses for the mixed division.
 
@@ -123,7 +123,7 @@ Serving position follows the team's score, just like in singles: the player who 
 
 ## How to play pickleball doubles: your first game {#first-doubles-game}
 
-If you're new, here's the routine I give students before their first doubles game at open play:
+If you're new, here's a simple routine before your first doubles game at open play:
 
 1. Put your paddle in the paddle stack and wait for your group of four.
 2. Agree on the game length (usually 11) and the scoring system.
@@ -137,7 +137,7 @@ Pickleball rules doubles beginners break most often are positional, not technica
 
 ## Common doubles mistakes {#common-doubles-mistakes}
 
-These are the doubles errors I correct most in my clinics:
+These are the most common doubles errors:
 
 - **Serving from the wrong side.** Check the score: the starting server's team is on its original sides when the score is even.
 - **Receivers switching sides.** Only the serving team switches after a point.
